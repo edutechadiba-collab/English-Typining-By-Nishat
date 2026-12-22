@@ -1,0 +1,6015 @@
+&lt;!DOCTYPE html&gt;
+
+&lt;html lang=&quot;bn&quot;&gt;
+
+&lt;head&gt;
+
+  &lt;meta charset=&quot;UTF-8&quot; /&gt;
+
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+
+  &lt;title&gt;বিজয় ৫২ বাংলা টাইপিং প্র্যাকটিস (অফলাইন) — হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র&lt;/title&gt;
+
+  &lt;style&gt;
+
+    :root {
+
+      --bg-page: #f4f7fb;
+
+      --bg-card: #ffffff;
+
+      --bg-muted: #eef2f7;
+
+      --text-main: #0f172a;
+
+      --text-muted: #475569;
+
+      --border-soft: #e2e8f0;
+
+      --accent: #0f4c81;
+
+      --accent-hover: #0a365c;
+
+      --key-bg: #f8fafc;
+
+      --key-border: #cbd5e1;
+
+      --key-text: #1e293b;
+
+      --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.06);
+
+      --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.16), 0 4px 6px -4px rgba(15, 23, 42, 0.1);
+
+    }
+
+
+
+    body.dark {
+
+      --bg-page: #0b1220;
+
+      --bg-card: #111b2e;
+
+      --bg-muted: #19253d;
+
+      --text-main: #f1f5f9;
+
+      --text-muted: #94a3b8;
+
+      --border-soft: #263552;
+
+      --accent: #38bdf8;
+
+      --accent-hover: #0ea5e9;
+
+      --key-bg: #1e293b;
+
+      --key-border: #334155;
+
+      --key-text: #e2e8f0;
+
+    }
+
+
+
+    *, *::before, *::after {
+
+      box-sizing: border-box;
+
+    }
+
+
+
+    html, body {
+
+      margin: 0;
+
+      padding: 0;
+
+    }
+
+
+
+    body {
+
+      min-height: 100vh;
+
+      display: flex;
+
+      flex-direction: column;
+
+      background-color: var(--bg-page);
+
+      color: var(--text-main);
+
+      font-family: "Noto Sans Bengali", "SolaimanLipi", "Kalpurush", "Nirmala UI", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      line-height: 1.5;
+
+      transition: background-color 0.2s ease, color 0.2s ease;
+
+    }
+
+
+
+    h1, h2, h3, p { margin: 0; }
+
+    button, input { font-family: inherit; color: inherit; }
+
+    button { cursor: pointer; background: transparent; border: none; }
+
+    button:disabled { cursor: not-allowed; }
+
+    a { color: inherit; text-decoration: none; }
+
+    .hidden { display: none !important; }
+
+
+
+    .card {
+
+      background-color: var(--bg-card);
+
+      border: 1px solid var(--border-soft);
+
+      box-shadow: var(--shadow-sm);
+
+    }
+
+
+
+    .muted-surface { background-color: var(--bg-muted); }
+
+
+
+    .container {
+
+      width: 100%;
+
+      max-width: 74rem;
+
+      margin: 0 auto;
+
+      padding: 0 1rem;
+
+    }
+
+
+
+    /* Header */
+
+    .site-header {
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 30;
+
+      border-left: 0;
+
+      border-right: 0;
+
+      border-top: 0;
+
+    }
+
+
+
+    .header-inner {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 0.75rem;
+
+      padding: 0.75rem 0;
+
+    }
+
+
+
+    .brand-group { display: flex; align-items: center; gap: 0.75rem; }
+
+
+
+    .brand-logo {
+
+      width: 2.5rem;
+
+      height: 2.5rem;
+
+      flex-shrink: 0;
+
+      border-radius: 0.75rem;
+
+      background: linear-gradient(135deg, #059669, #0f4c81);
+
+      color: #ffffff;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      font-weight: 800;
+
+      font-size: 1rem;
+
+      box-shadow: var(--shadow-sm);
+
+    }
+
+
+
+    .brand-title { font-size: 1rem; font-weight: 800; line-height: 1.25; }
+
+
+
+    .brand-sub {
+
+      font-size: 0.75rem;
+
+      color: var(--text-muted);
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      gap: 0.125rem 0.5rem;
+
+      margin-top: 0.125rem;
+
+    }
+
+
+
+    .ig-badge {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      padding: 0.125rem 0.5rem;
+
+      border-radius: 9999px;
+
+      font-size: 0.6875rem;
+
+      font-weight: 700;
+
+      background: linear-gradient(to right, #ec4899, #f59e0b);
+
+      color: #ffffff;
+
+    }
+
+
+
+    .header-actions { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+
+
+
+    /* Buttons */
+
+    .btn-ctrl {
+
+      padding: 0.375rem 0.75rem;
+
+      border-radius: 0.5rem;
+
+      font-size: 0.75rem;
+
+      font-weight: 600;
+
+      border: 1px solid var(--border-soft);
+
+      background-color: var(--bg-muted);
+
+      color: var(--text-main);
+
+    }
+
+    .btn-ctrl:hover { opacity: 0.88; }
+
+
+
+    .btn-primary {
+
+      padding: 0.375rem 0.875rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.75rem;
+
+      font-weight: 700;
+
+      color: #ffffff;
+
+      background-color: #059669;
+
+    }
+
+    .btn-primary:hover { background-color: #047857; }
+
+
+
+    .btn-danger-outline {
+
+      padding: 0.375rem 0.625rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.75rem;
+
+      font-weight: 600;
+
+      color: #e11d48;
+
+      border: 1px solid #fecdd3;
+
+    }
+
+    .btn-danger-outline:hover { background-color: rgba(225, 29, 72, 0.08); }
+
+
+
+    .btn-restart {
+
+      padding: 0.25rem 0.75rem;
+
+      border-radius: 0.5rem;
+
+      font-size: 0.75rem;
+
+      font-weight: 600;
+
+      color: #ffffff;
+
+      background-color: #d97706;
+
+    }
+
+    .btn-restart:hover { background-color: #b45309; }
+
+
+
+    .btn-emerald {
+
+      padding: 0.5rem 1rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.8125rem;
+
+      font-weight: 700;
+
+      color: #ffffff;
+
+      background-color: #059669;
+
+    }
+
+    .btn-emerald:hover { background-color: #047857; }
+
+
+
+    .btn-emerald-outline {
+
+      padding: 0.5rem 1rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.8125rem;
+
+      font-weight: 700;
+
+      color: #065f46;
+
+      border: 1px solid #059669;
+
+      background-color: #ffffff;
+
+    }
+
+    .btn-emerald-outline:hover { background-color: #d1fae5; }
+
+
+
+    /* Main Layout */
+
+    main {
+
+      flex: 1;
+
+      padding: 1.25rem 0;
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 1.25rem;
+
+    }
+
+
+
+    .section-card { border-radius: 1rem; padding: 1rem; }
+
+    .progress-card { border-left: 4px solid #059669; }
+
+
+
+    .row-between {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 0.75rem;
+
+    }
+
+
+
+    .row-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+
+
+
+    .section-heading { font-size: 0.9375rem; font-weight: 800; }
+
+    .section-title-sm { font-size: 0.875rem; font-weight: 700; }
+
+    .subtext { font-size: 0.75rem; color: var(--text-muted); }
+
+
+
+    /* Badges */
+
+    .badge-rank {
+
+      font-size: 0.6875rem;
+
+      font-weight: 700;
+
+      padding: 0.125rem 0.625rem;
+
+      border-radius: 9999px;
+
+      background-color: #d1fae5;
+
+      color: #065f46;
+
+    }
+
+
+
+    .badge-meta {
+
+      font-size: 0.75rem;
+
+      font-weight: 600;
+
+      padding: 0.25rem 0.625rem;
+
+      border-radius: 9999px;
+
+      background-color: #e0f2fe;
+
+      color: #075985;
+
+    }
+
+
+
+    .badge-tip {
+
+      font-size: 0.6875rem;
+
+      font-weight: 500;
+
+      padding: 0.125rem 0.625rem;
+
+      border-radius: 9999px;
+
+      background-color: #fffbeb;
+
+      color: #92400e;
+
+      border: 1px solid #fde68a;
+
+    }
+
+
+
+    .badge-line {
+
+      font-size: 0.75rem;
+
+      font-weight: 500;
+
+      padding: 0.125rem 0.5rem;
+
+      border-radius: 9999px;
+
+      color: var(--text-muted);
+
+    }
+
+
+
+    .badge-skill {
+
+      font-size: 0.75rem;
+
+      font-weight: 700;
+
+      padding: 0.125rem 0.625rem;
+
+      border-radius: 9999px;
+
+      background-color: #059669;
+
+      color: #ffffff;
+
+    }
+
+
+
+    .mode-note {
+
+      font-size: 0.75rem;
+
+      padding: 0.5rem 0.75rem;
+
+      border-radius: 0.75rem;
+
+      background-color: #eff6ff;
+
+      color: #1e40af;
+
+      border: 1px solid #bfdbfe;
+
+      margin-top: 0.75rem;
+
+    }
+
+
+
+    body.dark .mode-note {
+
+      background-color: rgba(14, 165, 233, 0.14);
+
+      color: #bae6fd;
+
+      border-color: rgba(56, 189, 248, 0.35);
+
+    }
+
+
+
+    /* Progress Bars */
+
+    .progress-track { width: 100%; border-radius: 9999px; overflow: hidden; }
+
+    .progress-track-lg { height: 0.625rem; margin-top: 0.75rem; }
+
+    .progress-track-md { height: 0.5rem; margin-bottom: 1rem; }
+
+
+
+    .progress-fill-course {
+
+      height: 100%;
+
+      background: linear-gradient(to right, #059669, #0ea5e9, #0f4c81);
+
+      transition: width 0.3s ease;
+
+    }
+
+
+
+    .progress-fill-line {
+
+      height: 100%;
+
+      background: linear-gradient(to right, #059669, #0ea5e9, #f59e0b);
+
+      transition: width 0.15s ease;
+
+    }
+
+
+
+    /* Roadmap */
+
+    .roadmap-panel {
+
+      margin-top: 1rem;
+
+      padding-top: 0.75rem;
+
+      border-top: 1px solid var(--border-soft);
+
+    }
+
+
+
+    .roadmap-grid {
+
+      display: grid;
+
+      grid-template-columns: 1fr;
+
+      gap: 0.625rem;
+
+      font-size: 0.75rem;
+
+    }
+
+
+
+    .roadmap-item { padding: 0.75rem; border-radius: 0.75rem; }
+
+    .roadmap-item-title { font-weight: 700; margin-bottom: 0.25rem; }
+
+
+
+    /* Selector */
+
+    .selector-stack { display: flex; flex-direction: column; gap: 0.75rem; }
+
+    .divider-top { padding-top: 0.5rem; border-top: 1px solid var(--border-soft); }
+
+
+
+    .level-btn {
+
+      padding: 0.375rem 0.75rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.8125rem;
+
+      font-weight: 600;
+
+      border: 1px solid var(--border-soft);
+
+      background-color: var(--bg-muted);
+
+      color: var(--text-main);
+
+    }
+
+    .level-btn.active { background-color: #0f4c81; color: #ffffff; border-color: #0f4c81; }
+
+    body.dark .level-btn.active { background-color: #38bdf8; color: #0f172a; border-color: #38bdf8; }
+
+
+
+    .tab-btn {
+
+      padding: 0.375rem 0.75rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.75rem;
+
+      font-weight: 600;
+
+      border: 1px solid var(--border-soft);
+
+      background-color: var(--bg-muted);
+
+      color: var(--text-main);
+
+    }
+
+    .tab-btn.active { background-color: #059669; color: #ffffff; border-color: #059669; }
+
+    body.dark .tab-btn.active { background-color: #34d399; color: #0f172a; border-color: #34d399; }
+
+
+
+    /* Stats */
+
+    .stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+
+    .stat-card { border-radius: 1rem; padding: 0.75rem; text-align: center; }
+
+    .stat-card-wide { grid-column: span 2 / span 2; }
+
+    .stat-label { font-size: 0.75rem; font-weight: 500; color: var(--text-muted); margin-bottom: 0.25rem; }
+
+    .stat-value { font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
+
+
+
+    .text-accent { color: var(--accent); }
+
+    .text-emerald { color: #059669; }
+
+    .text-rose { color: #e11d48; }
+
+    .text-amber { color: #d97706; }
+
+    .text-violet { color: #7c3aed; }
+
+    .text-sky { color: #0369a1; }
+
+    body.dark .text-emerald { color: #34d399; }
+
+    body.dark .text-sky { color: #38bdf8; }
+
+    body.dark .text-violet { color: #a78bfa; }
+
+
+
+    /* Typing Box */
+
+    .typing-card { cursor: text; position: relative; outline: none; }
+
+
+
+    .bangla-target-banner {
+
+      padding: 0.75rem 1rem;
+
+      border-radius: 0.75rem;
+
+      border: 1px dashed var(--key-border);
+
+      background-color: var(--bg-page);
+
+      margin-bottom: 0.75rem;
+
+      text-align: center;
+
+    }
+
+
+
+    .bangla-target-label {
+
+      font-size: 0.6875rem;
+
+      font-weight: 700;
+
+      color: var(--text-muted);
+
+      margin-bottom: 0.25rem;
+
+    }
+
+
+
+    .bangla-target-text {
+
+      font-size: 1.375rem;
+
+      font-weight: 800;
+
+      line-height: 1.55;
+
+      letter-spacing: 0.01em;
+
+    }
+
+
+
+    .mono-typing {
+
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      letter-spacing: 0.04em;
+
+    }
+
+
+
+    .prompt-box {
+
+      padding: 1rem;
+
+      border-radius: 0.75rem;
+
+      border: 1px solid var(--border-soft);
+
+      min-height: 112px;
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      align-content: center;
+
+      justify-content: center;
+
+      gap: 0.35rem;
+
+      user-select: none;
+
+    }
+
+
+
+    .token-chip {
+
+      display: inline-flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      justify-content: center;
+
+      min-width: 2.3rem;
+
+      padding: 0.3rem 0.42rem;
+
+      border-radius: 0.5rem;
+
+      border: 1px solid var(--border-soft);
+
+      background-color: var(--bg-card);
+
+      transition: all 0.1s ease;
+
+    }
+
+
+
+    .token-bn {
+
+      font-size: 1.15rem;
+
+      font-weight: 800;
+
+      line-height: 1.15;
+
+    }
+
+
+
+    .token-key {
+
+      font-size: 0.6875rem;
+
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      font-weight: 700;
+
+      color: var(--text-muted);
+
+      margin-top: 0.125rem;
+
+    }
+
+
+
+    .token-chip.space-chip {
+
+      min-width: 2.8rem;
+
+      opacity: 0.7;
+
+    }
+
+
+
+    .token-chip.char-correct {
+
+      background-color: rgba(16, 185, 129, 0.14);
+
+      border-color: #10b981;
+
+      color: #047857;
+
+    }
+
+
+
+    body.dark .token-chip.char-correct {
+
+      background-color: rgba(52, 211, 153, 0.18);
+
+      border-color: #34d399;
+
+      color: #6ee7b7;
+
+    }
+
+
+
+    .token-chip.char-wrong {
+
+      background-color: #e11d48;
+
+      border-color: #9f1239;
+
+      color: #ffffff;
+
+    }
+
+
+
+    .token-chip.char-wrong .token-key {
+
+      color: #ffe4e6;
+
+    }
+
+
+
+    .token-chip.char-current {
+
+      background-color: #f59e0b;
+
+      border-color: #b45309;
+
+      color: #0f172a;
+
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+
+      transform: translateY(-1px);
+
+    }
+
+
+
+    .token-chip.char-current .token-key {
+
+      color: #0f172a;
+
+    }
+
+
+
+    .hint-bar { margin-top: 1rem; font-size: 0.8125rem; }
+
+
+
+    .finger-hint-pill {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 0.45rem;
+
+      padding: 0.375rem 0.75rem;
+
+      border-radius: 9999px;
+
+      background-color: #fef3c7;
+
+      color: #78350f;
+
+      font-weight: 700;
+
+    }
+
+
+
+    /* Result Banner */
+
+    .result-banner {
+
+      margin-top: 1.25rem;
+
+      padding: 1rem 1.25rem;
+
+      border-radius: 1rem;
+
+      border: 2px solid #10b981;
+
+      background-color: #ecfdf5;
+
+      color: #0f172a;
+
+    }
+
+
+
+    .result-title { font-size: 1rem; font-weight: 800; color: #065f46; }
+
+    .result-summary { font-size: 0.8125rem; color: #064e3b; margin-top: 0.25rem; }
+
+
+
+    /* Virtual Bijoy Keyboard */
+
+    .kbd-section { overflow-x: auto; }
+
+
+
+    .legend-list {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      gap: 0.5rem;
+
+      font-size: 0.6875rem;
+
+      color: var(--text-muted);
+
+    }
+
+
+
+    .legend-item { display: inline-flex; align-items: center; gap: 0.25rem; }
+
+    .legend-dot { width: 0.625rem; height: 0.625rem; border-radius: 2px; display: inline-block; }
+
+
+
+    .bg-pink { background-color: #ec4899; }
+
+    .bg-violet { background-color: #8b5cf6; }
+
+    .bg-blue { background-color: #3b82f6; }
+
+    .bg-emerald { background-color: #10b981; }
+
+    .bg-teal { background-color: #14b8a6; }
+
+    .bg-sky { background-color: #0ea5e9; }
+
+    .bg-amber { background-color: #f59e0b; }
+
+
+
+    .kbd-board {
+
+      min-width: 680px;
+
+      max-width: 64rem;
+
+      margin: 0 auto;
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 0.375rem;
+
+    }
+
+
+
+    .kbd-row { display: flex; justify-content: center; gap: 0.35rem; }
+
+
+
+    .kbd-key {
+
+      width: 3.15rem;
+
+      height: 3.15rem;
+
+      background-color: var(--key-bg);
+
+      border: 1px solid var(--key-border);
+
+      border-bottom-width: 3px;
+
+      border-radius: 0.55rem;
+
+      color: var(--key-text);
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      justify-content: center;
+
+      padding: 0.15rem;
+
+      line-height: 1.05;
+
+      transition: transform 0.08s ease, background-color 0.12s ease, box-shadow 0.12s ease, opacity 0.15s ease;
+
+      user-select: none;
+
+    }
+
+
+
+    .kbd-key-shift { width: 4.9rem; font-size: 0.72rem; font-weight: 700; }
+
+    .kbd-key-space { width: 20rem; font-size: 0.8rem; font-weight: 700; }
+
+
+
+    .kbd-top-line {
+
+      width: 100%;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      padding: 0 0.2rem;
+
+      font-size: 0.625rem;
+
+      opacity: 0.78;
+
+    }
+
+
+
+    .kbd-en {
+
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      font-weight: 700;
+
+    }
+
+
+
+    .kbd-bn-shift {
+
+      font-weight: 700;
+
+      color: #0284c7;
+
+    }
+
+
+
+    body.dark .kbd-bn-shift {
+
+      color: #7dd3fc;
+
+    }
+
+
+
+    .kbd-bn-main {
+
+      font-size: 1.05rem;
+
+      font-weight: 800;
+
+      margin-top: 0.1rem;
+
+    }
+
+
+
+    .kbd-key.home-row-marker { position: relative; }
+
+    .kbd-key.home-row-marker::after {
+
+      content: "";
+
+      position: absolute;
+
+      bottom: 2px;
+
+      left: 50%;
+
+      transform: translateX(-50%);
+
+      width: 14px;
+
+      height: 2px;
+
+      border-radius: 99px;
+
+      background-color: #f59e0b;
+
+    }
+
+
+
+    .kbd-key.finger-l-pinky { border-top: 3px solid #ec4899; }
+
+    .kbd-key.finger-l-ring { border-top: 3px solid #8b5cf6; }
+
+    .kbd-key.finger-l-middle { border-top: 3px solid #3b82f6; }
+
+    .kbd-key.finger-l-index { border-top: 3px solid #10b981; }
+
+    .kbd-key.finger-r-index { border-top: 3px solid #14b8a6; }
+
+    .kbd-key.finger-r-middle { border-top: 3px solid #3b82f6; }
+
+    .kbd-key.finger-r-ring { border-top: 3px solid #8b5cf6; }
+
+    .kbd-key.finger-r-pinky { border-top: 3px solid #ec4899; }
+
+    .kbd-key.finger-thumb { border-top: 3px solid #f59e0b; }
+
+
+
+    .kbd-key.key-target {
+
+      background-color: #f59e0b !important;
+
+      border-color: #b45309 !important;
+
+      color: #0f172a !important;
+
+      transform: translateY(1px);
+
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+
+      opacity: 1 !important;
+
+    }
+
+
+
+    .kbd-key.key-target .kbd-bn-shift,
+
+    .kbd-key.key-target .kbd-top-line {
+
+      color: #0f172a !important;
+
+      opacity: 0.9;
+
+    }
+
+
+
+    .kbd-key.key-shift-target {
+
+      background-color: #0ea5e9 !important;
+
+      border-color: #0369a1 !important;
+
+      color: #ffffff !important;
+
+      box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.32);
+
+      opacity: 1 !important;
+
+    }
+
+
+
+    .kbd-key.key-hit-ok {
+
+      background-color: #10b981 !important;
+
+      border-color: #047857 !important;
+
+      color: #ffffff !important;
+
+      transform: translateY(2px);
+
+      opacity: 1 !important;
+
+    }
+
+
+
+    .kbd-key.key-hit-bad {
+
+      background-color: #e11d48 !important;
+
+      border-color: #9f1239 !important;
+
+      color: #ffffff !important;
+
+      transform: translateY(2px);
+
+      opacity: 1 !important;
+
+    }
+
+
+
+    .kbd-key.key-dim { opacity: 0.35; }
+
+
+
+    /* Bottom Grid */
+
+    .bottom-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+
+
+
+    .benchmark-list { display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.8125rem; margin-top: 0.75rem; }
+
+    .benchmark-row { display: flex; align-items: center; justify-content: space-between; padding: 0.5rem 0.75rem; border-radius: 0.75rem; }
+
+
+
+    .history-wrap { overflow-x: auto; margin-top: 0.5rem; }
+
+    .history-empty { font-size: 0.75rem; padding: 1.5rem 0; text-align: center; color: var(--text-muted); }
+
+    .history-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; }
+
+    .history-table th { color: var(--text-muted); font-weight: 600; padding-bottom: 0.5rem; }
+
+    .history-table td { padding: 0.5rem 0.375rem; border-top: 1px solid var(--border-soft); }
+
+    .history-table td:first-child, .history-table th:first-child { text-align: left; padding-left: 0; }
+
+    .history-table td:last-child, .history-table th:last-child { text-align: right; padding-right: 0; }
+
+
+
+    .text-center { text-align: center; }
+
+    .font-bold { font-weight: 700; }
+
+    .font-semibold { font-weight: 600; }
+
+    .font-normal { font-weight: 400; }
+
+    .text-11 { font-size: 0.6875rem; }
+
+    .text-muted { color: var(--text-muted); }
+
+
+
+    .btn-link-danger { font-size: 0.75rem; font-weight: 600; color: #e11d48; }
+
+    .btn-link-danger:hover { text-decoration: underline; }
+
+
+
+    /* Footer */
+
+    .site-footer { border-left: 0; border-right: 0; border-bottom: 0; margin-top: 1.5rem; }
+
+    .footer-inner {
+
+      padding: 1rem 0;
+
+      font-size: 0.75rem;
+
+      color: var(--text-muted);
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 0.5rem;
+
+    }
+
+    .footer-inner strong { color: var(--text-main); }
+
+    .footer-link { font-weight: 700; color: #db2777; }
+
+    .footer-link:hover { text-decoration: underline; }
+
+
+
+    /* Toast */
+
+    .toast {
+
+      position: fixed;
+
+      bottom: 1.25rem;
+
+      right: 1.25rem;
+
+      z-index: 50;
+
+      padding: 0.625rem 1rem;
+
+      border-radius: 0.75rem;
+
+      background-color: #0f172a;
+
+      color: #ffffff;
+
+      font-size: 0.75rem;
+
+      font-weight: 600;
+
+      box-shadow: var(--shadow-lg);
+
+      opacity: 1;
+
+      transform: translateY(0);
+
+      transition: opacity 0.25s ease, transform 0.25s ease;
+
+    }
+
+    .toast.toast-hidden { opacity: 0; pointer-events: none; transform: translateY(0.5rem); }
+
+
+
+    .hidden-input {
+
+      position: absolute;
+
+      opacity: 0;
+
+      pointer-events: none;
+
+      width: 1px;
+
+      height: 1px;
+
+    }
+
+
+
+    @media (min-width: 640px) {
+
+      .brand-title { font-size: 1.125rem; }
+
+      .section-card { padding: 1.25rem; }
+
+      .section-heading { font-size: 1rem; }
+
+      .typing-card { padding: 1.5rem; }
+
+      .bangla-target-text { font-size: 1.65rem; }
+
+      .stats-grid { grid-template-columns: repeat(5, 1fr); }
+
+      .stat-card-wide { grid-column: span 1 / span 1; }
+
+      .roadmap-grid { grid-template-columns: repeat(2, 1fr); }
+
+      .kbd-key { width: 3.7rem; height: 3.55rem; }
+
+      .kbd-key-shift { width: 5.5rem; }
+
+      .kbd-key-space { width: 24rem; }
+
+      .kbd-bn-main { font-size: 1.18rem; }
+
+    }
+
+
+
+    @media (min-width: 1024px) {
+
+      .roadmap-grid { grid-template-columns: repeat(3, 1fr); }
+
+      .bottom-grid { grid-template-columns: 2fr 3fr; }
+
+    }
+
+
+
+    .print-only-card {
+
+      display: none;
+
+    }
+
+
+
+    .student-meta-row {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 0.5rem;
+
+      margin-top: 0.75rem;
+
+    }
+
+
+
+    .student-meta-input {
+
+      flex: 1;
+
+      min-width: 150px;
+
+      padding: 0.45rem 0.7rem;
+
+      border-radius: 0.6rem;
+
+      border: 1px solid #a7f3d0;
+
+      background-color: #ffffff;
+
+      color: #0f172a;
+
+      font-size: 0.8125rem;
+
+      outline: none;
+
+    }
+
+
+
+    .student-meta-input:focus {
+
+      border-color: #059669;
+
+      box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.2);
+
+    }
+
+
+
+    .btn-print {
+
+      padding: 0.5rem 1rem;
+
+      border-radius: 0.75rem;
+
+      font-size: 0.8125rem;
+
+      font-weight: 700;
+
+      color: #ffffff;
+
+      background-color: #0f4c81;
+
+    }
+
+
+
+    .btn-print:hover {
+
+      background-color: #0a365c;
+
+    }
+
+
+
+    @media print {
+
+      body * {
+
+        visibility: hidden !important;
+
+      }
+
+      #printableResultCard, #printableResultCard * {
+
+        visibility: visible !important;
+
+      }
+
+      #printableResultCard {
+
+        display: block !important;
+
+        position: fixed;
+
+        inset: 0;
+
+        background: #ffffff !important;
+
+        color: #0f172a !important;
+
+        padding: 2rem;
+
+        border: 6px double #0f4c81;
+
+        margin: 1rem;
+
+      }
+
+      .p-header {
+
+        text-align: center;
+
+        border-bottom: 2px solid #0f4c81;
+
+        padding-bottom: 1rem;
+
+        margin-bottom: 1.5rem;
+
+      }
+
+      .p-header h1 {
+
+        font-size: 1.6rem;
+
+        color: #0f4c81;
+
+        margin-bottom: 0.25rem;
+
+      }
+
+      .p-header p {
+
+        font-size: 0.9rem;
+
+        color: #334155;
+
+      }
+
+      .p-badge {
+
+        display: inline-block;
+
+        margin-top: 0.75rem;
+
+        padding: 0.35rem 1rem;
+
+        border-radius: 9999px;
+
+        background: #059669;
+
+        color: #ffffff;
+
+        font-weight: 800;
+
+        font-size: 0.95rem;
+
+      }
+
+      .p-badge.fail {
+
+        background: #e11d48;
+
+      }
+
+      .p-meta-table, .p-score-table {
+
+        width: 100%;
+
+        border-collapse: collapse;
+
+        margin-bottom: 1.5rem;
+
+        font-size: 0.95rem;
+
+      }
+
+      .p-meta-table td, .p-score-table th, .p-score-table td {
+
+        border: 1px solid #cbd5e1;
+
+        padding: 0.65rem 0.85rem;
+
+      }
+
+      .p-score-table th {
+
+        background: #f1f5f9;
+
+        text-align: center;
+
+      }
+
+      .p-score-table td {
+
+        text-align: center;
+
+        font-weight: 800;
+
+        font-size: 1.15rem;
+
+      }
+
+      .p-sign {
+
+        display: flex;
+
+        justify-content: space-between;
+
+        margin-top: 4rem;
+
+        font-size: 0.9rem;
+
+      }
+
+      .p-sign div {
+
+        border-top: 1px solid #334155;
+
+        padding-top: 0.35rem;
+
+        min-width: 180px;
+
+        text-align: center;
+
+      }
+
+    }
+
+
+
+    .roster-bar {
+
+      margin-top: 0.65rem;
+
+      padding: 0.65rem 0.75rem;
+
+      border-radius: 0.75rem;
+
+      border: 1px dashed var(--border-soft);
+
+      background-color: var(--bg-page);
+
+    }
+
+
+
+    .roster-header {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 0.5rem;
+
+      margin-bottom: 0.45rem;
+
+      font-size: 0.75rem;
+
+      color: var(--text-muted);
+
+    }
+
+
+
+    .roster-chips {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 0.4rem;
+
+    }
+
+
+
+    .student-chip {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 0.35rem;
+
+      padding: 0.25rem 0.55rem;
+
+      border-radius: 9999px;
+
+      font-size: 0.72rem;
+
+      font-weight: 600;
+
+      border: 1px solid var(--border-soft);
+
+      background-color: var(--bg-card);
+
+      color: var(--text-main);
+
+      cursor: pointer;
+
+      transition: all 0.12s ease;
+
+    }
+
+
+
+    .student-chip:hover {
+
+      border-color: var(--accent);
+
+    }
+
+
+
+    .student-chip.active {
+
+      background-color: #0f4c81;
+
+      border-color: #0f4c81;
+
+      color: #ffffff;
+
+    }
+
+
+
+    body.dark .student-chip.active {
+
+      background-color: #38bdf8;
+
+      border-color: #38bdf8;
+
+      color: #0f172a;
+
+    }
+
+
+
+    .student-chip-del {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      width: 16px;
+
+      height: 16px;
+
+      border-radius: 9999px;
+
+      font-size: 0.7rem;
+
+      line-height: 1;
+
+      opacity: 0.75;
+
+    }
+
+
+
+    .student-chip-del:hover {
+
+      background-color: rgba(225, 29, 72, 0.2);
+
+      color: #e11d48;
+
+      opacity: 1;
+
+    }
+
+
+
+    .student-chip.active .student-chip-del:hover {
+
+      background-color: rgba(255, 255, 255, 0.25);
+
+      color: #ffffff;
+
+    }
+
+
+
+    .btn-save-student {
+
+      padding: 0.45rem 0.85rem;
+
+      border-radius: 0.6rem;
+
+      font-size: 0.75rem;
+
+      font-weight: 700;
+
+      color: #ffffff;
+
+      background-color: #059669;
+
+      white-space: nowrap;
+
+    }
+
+
+
+    .btn-save-student:hover {
+
+      background-color: #047857;
+
+    }
+
+
+
+    .html-copy-modal {
+
+      position: fixed;
+
+      inset: 0;
+
+      z-index: 9999;
+
+      background: rgba(15, 23, 42, 0.72);
+
+      display: none;
+
+      align-items: center;
+
+      justify-content: center;
+
+      padding: 16px;
+
+    }
+
+    .html-copy-modal.open {
+
+      display: flex;
+
+    }
+
+    .html-copy-dialog {
+
+      width: 100%;
+
+      max-width: 780px;
+
+      background: var(--bg-card, #ffffff);
+
+      color: var(--text-main, #0f172a);
+
+      border: 1px solid var(--border-soft, #cbd5e1);
+
+      border-radius: 16px;
+
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+
+      display: flex;
+
+      flex-direction: column;
+
+      max-height: 88vh;
+
+      overflow: hidden;
+
+    }
+
+    .html-copy-head {
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 12px;
+
+      padding: 14px 18px;
+
+      border-bottom: 1px solid var(--border-soft, #e2e8f0);
+
+    }
+
+    .html-copy-head h3 {
+
+      margin: 0;
+
+      font-size: 1rem;
+
+      font-weight: 700;
+
+    }
+
+    .html-copy-close {
+
+      background: transparent;
+
+      border: 1px solid var(--border-soft, #cbd5e1);
+
+      color: var(--text-main, #0f172a);
+
+      border-radius: 8px;
+
+      padding: 4px 10px;
+
+      cursor: pointer;
+
+      font-size: 0.9rem;
+
+    }
+
+    .html-copy-body {
+
+      padding: 14px 18px;
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 10px;
+
+      overflow: hidden;
+
+    }
+
+    .html-copy-hint {
+
+      margin: 0;
+
+      font-size: 0.84rem;
+
+      opacity: 0.85;
+
+      line-height: 1.45;
+
+    }
+
+    .html-copy-textarea {
+
+      width: 100%;
+
+      height: 360px;
+
+      max-height: 52vh;
+
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      font-size: 12px;
+
+      line-height: 1.45;
+
+      padding: 12px;
+
+      border-radius: 10px;
+
+      border: 1px solid var(--border-soft, #cbd5e1);
+
+      background: var(--bg-muted, #f8fafc);
+
+      color: var(--text-main, #0f172a);
+
+      resize: vertical;
+
+      box-sizing: border-box;
+
+    }
+
+    .html-copy-actions {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      gap: 8px;
+
+      padding: 12px 18px;
+
+      border-top: 1px solid var(--border-soft, #e2e8f0);
+
+    }
+
+    .html-copy-status {
+
+      font-size: 0.82rem;
+
+      margin-left: auto;
+
+      font-weight: 600;
+
+    }
+
+    .html-btn-primary {
+
+      background: #2563eb;
+
+      color: #ffffff;
+
+      border: none;
+
+      border-radius: 8px;
+
+      padding: 8px 14px;
+
+      font-weight: 600;
+
+      font-size: 0.86rem;
+
+      cursor: pointer;
+
+    }
+
+    .html-btn-primary:hover {
+
+      background: #1d4ed8;
+
+    }
+
+    .html-btn-secondary {
+
+      background: var(--bg-muted, #f1f5f9);
+
+      color: var(--text-main, #0f172a);
+
+      border: 1px solid var(--border-soft, #cbd5e1);
+
+      border-radius: 8px;
+
+      padding: 8px 14px;
+
+      font-weight: 600;
+
+      font-size: 0.86rem;
+
+      cursor: pointer;
+
+    }
+
+    .html-btn-green {
+
+      background: #059669;
+
+      color: #ffffff;
+
+      border: none;
+
+      border-radius: 8px;
+
+      padding: 8px 14px;
+
+      font-weight: 600;
+
+      font-size: 0.86rem;
+
+      cursor: pointer;
+
+    }
+
+    .html-btn-green:hover {
+
+      background: #047857;
+
+    }
+
+    @media print {
+
+      .html-copy-modal { display: none !important; }
+
+    }
+
+  &lt;/style&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+
+
+  &lt;!-- Header --&gt;
+
+  &lt;header class=&quot;card site-header&quot;&gt;
+
+    &lt;div class=&quot;container header-inner&quot;&gt;
+
+      &lt;div class=&quot;brand-group&quot;&gt;
+
+        &lt;div class=&quot;brand-logo&quot;&gt;বি&lt;/div&gt;
+
+        &lt;div&gt;
+
+          &lt;h1 class=&quot;brand-title&quot;&gt;বিজয় ৫২ বাংলা টাইপিং প্র্যাকটিস — বেসিক থেকে অ্যাডভান্সড&lt;/h1&gt;
+
+          &lt;p class=&quot;brand-sub&quot;&gt;
+
+            &lt;span&gt;হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র • আদিবা এডুটেক অ্যান্ড লার্নিং হোম&lt;/span&gt;
+
+            &lt;a href=&quot;https://www.instagram.com/nrnishat07/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;ig-badge&quot;&gt;
+
+              IG: @nrnishat07
+
+            &lt;/a&gt;
+
+          &lt;/p&gt;
+
+        &lt;/div&gt;
+
+      &lt;/div&gt;
+
+
+
+      <div class="header-actions">
+
+        <button id="toggleSoundBtn" type="button" class="btn-ctrl">🔊 শব্দ: চালু</button>
+
+        <button id="toggleKeyLabelBtn" type="button" class="btn-ctrl">🔤 ইংরেজি কী: চালু</button>
+
+        <button id="toggleKbdBtn" type="button" class="btn-ctrl">⌨️ কিবোর্ড: চালু</button>
+
+        <button id="copyHtmlBtn" type="button" class="btn-ctrl" title="সম্পূর্ণ HTML কোড কপি করুন">📋 HTML কপি</button>
+
+        <button id="toggleThemeBtn" type="button" class="btn-ctrl">🌙 ডার্ক</button>
+
+      </div>
+
+    </div>
+
+  &lt;/header&gt;
+
+
+
+  &lt;!-- Main Content --&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+
+
+
+    <!-- Progress Tracker -->
+
+    <section class="card section-card progress-card">
+
+      <div class="row-between">
+
+        <div>
+
+          <div class="row-wrap">
+
+            <h2 class="section-heading">বিজয় ৫২ স্টেপ-বাই-স্টেপ ট্রেনিং প্রোগ্রেস</h2>
+
+            <span id="studentRankBadge" class="badge-rank">নতুন শিক্ষার্থী</span>
+
+          </div>
+
+          <p id="courseProgressText" class="subtext" style="margin-top: 0.2rem;">
+
+            ০/৩০টি পাঠ সম্পন্ন (০%) — কোনো বিজয় সফটওয়্যার ছাড়াই সরাসরি ইংরেজি কিবোর্ডে প্র্যাকটিস করুন।
+
+          </p>
+
+        </div>
+
+        <div class="row-wrap">
+
+          <button id="continueCourseBtn" type="button" class="btn-primary">▶ পরবর্তী পাঠ শুরু করুন</button>
+
+          <button id="toggleRoadmapBtn" type="button" class="btn-ctrl">🗺️ রোডম্যাপ</button>
+
+          <button id="resetProgressBtn" type="button" class="btn-danger-outline">রিসেট</button>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="progress-track progress-track-lg muted-surface">
+
+        <div id="courseProgressBar" class="progress-fill-course" style="width: 0%;"></div>
+
+      </div>
+
+
+
+      <div class="student-meta-row" style="margin-top: 0.75rem;">
+
+        <input id="topStudentNameInput" type="text" class="student-meta-input" style="border-color: var(--border-soft); background-color: var(--bg-muted); color: var(--text-main);" placeholder="শিক্ষার্থীর নাম লিখুন (যেমন: মোঃ রহিম)" />
+
+        <input id="topStudentBatchInput" type="text" class="student-meta-input" style="border-color: var(--border-soft); background-color: var(--bg-muted); color: var(--text-main);" placeholder="রোল / ব্যাচ (যেমন: ব্যাচ-১৫, রোল-০৪)" />
+
+        <button id="saveStudentBtn" type="button" class="btn-save-student">+ নাম সেভ (১০টি)</button>
+
+      </div>
+
+      <div class="roster-bar">
+
+        <div class="roster-header">
+
+          <span><strong>সংরক্ষিত শিক্ষার্থী:</strong> <span id="rosterCountText">০/১০</span> — ক্লিক করে শিক্ষার্থী সিলেক্ট করুন</span>
+
+        </div>
+
+        <div id="studentRosterChips" class="roster-chips"></div>
+
+      </div>
+
+
+
+      <div class="mode-note">
+
+        <strong>গুরুত্বপূর্ণ নির্দেশনা:</strong> আপনার কম্পিউটারে <strong>English (EN)</strong> কিবোর্ড চালু রাখুন। এই অ্যাপে বিল্ট-ইন <strong>বিজয় ৫২ কিবোর্ড ম্যাপিং</strong> দেওয়া আছে—তাই আলাদা সফটওয়্যার চালু না করেই <code>j = ক</code>, <code>k = ত</code>, <code>f = া</code>, <code>g = ্ (লিংক)</code> চাপলেই সঠিক বিজয় প্র্যাকটিস হবে।
+
+      </div>
+
+
+
+      <!-- Collapsible Roadmap -->
+
+      <div id="roadmapPanel" class="roadmap-panel hidden">
+
+        <div class="roadmap-grid">
+
+          <div class="roadmap-item muted-surface">
+
+            <div class="roadmap-item-title">ধাপ ১ • হোম রো (Day 1–3)</div>
+
+            <p class="text-muted">ডান হাতে <strong>ব ক ত দ</strong> এবং বাম হাতে <strong>ৃ ু ি া ্</strong> আয়ত্ত করুন।</p>
+
+          </div>
+
+          <div class="roadmap-item muted-surface">
+
+            <div class="roadmap-item-title">ধাপ ২ • টপ রো (Day 4–6)</div>
+
+            <p class="text-muted"><strong>ঙ য ড প ট চ জ হ গ ড়</strong> ও Shift বর্ণে হাত অভ্যস্ত করুন।</p>
+
+          </div>
+
+          <div class="roadmap-item muted-surface">
+
+            <div class="roadmap-item-title">ধাপ ৩ • বটম রো (Day 7–9)</div>
+
+            <p class="text-muted"><strong>র ন স ম</strong> এবং <strong>ে ৈ ও ্র ্য</strong> দিয়ে বাস্তব শব্দ লিখুন।</p>
+
+          </div>
+
+          <div class="roadmap-item muted-surface">
+
+            <div class="roadmap-item-title">ধাপ ৪ • স্বরবর্ণ ও লিংক (Day 10–13)</div>
+
+            <p class="text-muted"><code>g + কার</code> দিয়ে <strong>আ ই ঈ উ ঊ ঋ এ ঐ ঔ</strong> এবং ফলা শিখুন।</p>
+
+          </div>
+
+          <div class="roadmap-item muted-surface">
+
+            <div class="roadmap-item-title">ধাপ ৫ • যুক্তাক্ষর ও সংখ্যা (Day 14–17)</div>
+
+            <p class="text-muted"><strong>ক্ত, ন্দ, ন্ত, ক্ষ, জ্ঞ</strong> সহ বাংলা সংখ্যা ১–০ ও দাঁড়ি (।) প্র্যাকটিস করুন।</p>
+
+          </div>
+
+          <div class="roadmap-item muted-surface">
+
+            <div class="roadmap-item-title">ধাপ ৬ • স্পিড টেস্ট ও প্রো (Day 18+)</div>
+
+            <p class="text-muted">সরকারি চাকরি ও অফিসের জন্য প্রতিদিন ৩০ মিনিটে <strong>২৫–৪০+ WPM</strong> লক্ষ্য রাখুন।</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- Level & Lesson Selector -->
+
+    <section class="card section-card selector-stack">
+
+      <div class="row-between">
+
+        <h2 class="section-title-sm">১. লেভেল নির্বাচন করুন</h2>
+
+        <span id="lessonMetaBadge" class="badge-meta">হোম রো</span>
+
+      </div>
+
+      <div id="levelTabs" class="row-wrap"></div>
+
+
+
+      <div class="divider-top">
+
+        <div class="row-between" style="margin-bottom: 0.5rem;">
+
+          <div class="subtext font-semibold">২. পাঠ নির্বাচন করুন (সম্পন্ন পাঠে ✓ চিহ্ন থাকবে):</div>
+
+          <div id="levelTipText" class="badge-tip"></div>
+
+        </div>
+
+        <div id="lessonTabs" class="row-wrap"></div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- Live Stats Bar -->
+
+    <section class="stats-grid">
+
+      <div class="card stat-card">
+
+        <div class="stat-label">গতি (WPM)</div>
+
+        <div id="statWpm" class="stat-value text-accent">0</div>
+
+      </div>
+
+      <div class="card stat-card">
+
+        <div class="stat-label">নির্ভুলতা</div>
+
+        <div id="statAcc" class="stat-value text-emerald">100%</div>
+
+      </div>
+
+      <div class="card stat-card">
+
+        <div class="stat-label">ভুল</div>
+
+        <div id="statErr" class="stat-value text-rose">0</div>
+
+      </div>
+
+      <div class="card stat-card">
+
+        <div id="statTimerLabel" class="stat-label">সময়</div>
+
+        <div id="statTime" class="stat-value text-amber">00:00</div>
+
+      </div>
+
+      <div class="card stat-card stat-card-wide">
+
+        <div class="stat-label">সর্বোচ্চ WPM</div>
+
+        <div id="statBestWpm" class="stat-value text-violet">0</div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- Typing Box Card -->
+
+    <section id="typingCard" class="card section-card typing-card" tabindex="0">
+
+      <input id="hiddenTypingInput" class="hidden-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="বিজয় টাইপিং ইনপুট" />
+
+
+
+      <div class="row-between" style="margin-bottom: 0.75rem;">
+
+        <div class="row-wrap">
+
+          <span id="currentLessonTitle" class="section-title-sm">পাঠ ১: মূল ব্যঞ্জন ও কার</span>
+
+          <span id="subLineCounter" class="badge-line muted-surface">লাইন ১/৪</span>
+
+        </div>
+
+        <div class="row-wrap">
+
+          <button id="prevLineBtn" type="button" class="btn-ctrl">← আগের</button>
+
+          <button id="nextLineBtn" type="button" class="btn-ctrl">পরের →</button>
+
+          <button id="restartBtn" type="button" class="btn-restart">↻ আবার শুরু (Esc)</button>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- Line Progress Bar -->
+
+      <div class="progress-track progress-track-md muted-surface">
+
+        <div id="progressBar" class="progress-fill-line" style="width: 0%;"></div>
+
+      </div>
+
+
+
+      <!-- Target Bangla Word Preview -->
+
+      <div class="bangla-target-banner">
+
+        <div class="bangla-target-label">লক্ষ্য বাংলা লেখা (বিজয় ৫২ কি-ক্রম নিচে দেখুন)</div>
+
+        <div id="banglaPreviewText" class="bangla-target-text"></div>
+
+      </div>
+
+
+
+      <!-- Key-by-Key Token Display -->
+
+      <div id="promptDisplay" class="prompt-box muted-surface"></div>
+
+
+
+      <!-- Focus / Finger Hint Bar -->
+
+      <div class="row-between hint-bar">
+
+        <div id="fingerHint" class="finger-hint-pill">
+
+          🎯 শুরু করতে ইংরেজি কিবোর্ডে টাইপ করুন
+
+        </div>
+
+        <div id="focusStatus" class="subtext">
+
+          বক্সে ক্লিক করে টাইপ শুরু করুন • Space = ␣
+
+        </div>
+
+      </div>
+
+
+
+      <!-- Completion Banner -->
+
+      <div id="resultBanner" class="result-banner hidden">
+
+        <div class="row-between">
+
+          <div>
+
+            <div class="row-wrap">
+
+              <h3 class="result-title">🎉 অসাধারণ! পাঠটি সম্পন্ন হয়েছে</h3>
+
+              <span id="skillBadge" class="badge-skill">বেসিক</span>
+
+            </div>
+
+            <p id="resultSummaryText" class="result-summary"></p>
+
+          </div>
+
+          <div class="row-wrap">
+
+            <button id="printResultBtn" type="button" class="btn-print">🖨️ রেজাল্ট প্রিন্ট</button>
+
+            <button id="retryLessonBtn" type="button" class="btn-emerald-outline">আবার অনুশীলন</button>
+
+            <button id="nextLessonBtn" type="button" class="btn-emerald">পরের পাঠ →</button>
+
+          </div>
+
+        </div>
+
+        <div class="student-meta-row">
+
+          <input id="studentNameInput" type="text" class="student-meta-input" placeholder="শিক্ষার্থীর নাম লিখুন (যেমন: মোঃ রহিম)" />
+
+          <input id="studentBatchInput" type="text" class="student-meta-input" placeholder="রোল / ব্যাচ (যেমন: ব্যাচ-১৫, রোল-০৪)" />
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- Virtual Bijoy 52 Keyboard -->
+
+    <section id="keyboardSection" class="card section-card kbd-section">
+
+      <div class="row-between" style="margin-bottom: 0.75rem;">
+
+        <h2 class="section-title-sm">ভার্চুয়াল বিজয় ৫২ কিবোর্ড গাইড (উপরে নীল = Shift, নিচে = সাধারণ)</h2>
+
+        <div class="legend-list">
+
+          <span class="legend-item"><i class="legend-dot bg-pink"></i>কনিষ্ঠা</span>
+
+          <span class="legend-item"><i class="legend-dot bg-violet"></i>অনামিকা</span>
+
+          <span class="legend-item"><i class="legend-dot bg-blue"></i>মধ্যমা</span>
+
+          <span class="legend-item"><i class="legend-dot bg-emerald"></i>বাম তর্জনী</span>
+
+          <span class="legend-item"><i class="legend-dot bg-teal"></i>ডান তর্জনী</span>
+
+          <span class="legend-item"><i class="legend-dot bg-sky"></i>Shift</span>
+
+          <span class="legend-item"><i class="legend-dot bg-amber"></i>Space</span>
+
+        </div>
+
+      </div>
+
+      <div id="virtualKeyboard" class="kbd-board"></div>
+
+    </section>
+
+
+
+    <!-- Benchmarks & History Grid -->
+
+    <section class="bottom-grid">
+
+      <div class="card section-card">
+
+        <h3 class="section-title-sm">বাংলা টাইপিং মানদণ্ড (বিজয় ৫২)</h3>
+
+        <div class="benchmark-list">
+
+          <div class="benchmark-row muted-surface">
+
+            <span class="font-semibold">বেসিক</span>
+
+            <span class="text-muted">৮–১৫ WPM • ৮৫%+</span>
+
+          </div>
+
+          <div class="benchmark-row muted-surface">
+
+            <span class="font-semibold text-sky">ইন্টারমিডিয়েট (অফিস উপযোগী)</span>
+
+            <span class="text-muted">১৬–২৪ WPM • ৯২%+</span>
+
+          </div>
+
+          <div class="benchmark-row muted-surface">
+
+            <span class="font-semibold text-emerald">অ্যাডভান্সড (সরকারি চাকরি মান)</span>
+
+            <span class="text-muted">২৫–৩৫ WPM • ৯৫%+</span>
+
+          </div>
+
+          <div class="benchmark-row muted-surface">
+
+            <span class="font-semibold text-violet">প্রো বাংলা টাইপিস্ট</span>
+
+            <span class="text-muted">৪০+ WPM • ৯৮%+</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="card section-card">
+
+        <div class="row-between">
+
+          <h3 class="section-title-sm">সাম্প্রতিক ফলাফল (হিস্ট্রি)</h3>
+
+          <div class="row-wrap">
+
+            <button id="printHistoryBtn" type="button" class="btn-print" style="padding: 0.3rem 0.7rem; font-size: 0.72rem;">🖨️ সব রেজাল্ট প্রিন্ট</button>
+
+            <button id="clearHistoryBtn" type="button" class="btn-link-danger">হিস্ট্রি মুছুন</button>
+
+          </div>
+
+        </div>
+
+        <div id="historyContainer" class="history-wrap">
+
+          <p class="history-empty">
+
+            এখনো কোনো পাঠ সম্পন্ন হয়নি। একটি পাঠ শেষ করলেই আপনার WPM ও নির্ভুলতা এখানে সংরক্ষিত হবে।
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+  &lt;/main&gt;
+
+
+
+  &lt;!-- Footer --&gt;
+
+  &lt;footer class=&quot;card site-footer&quot;&gt;
+
+    &lt;div class=&quot;container footer-inner&quot;&gt;
+
+      &lt;div&gt;
+
+        &lt;strong&gt;হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র&lt;/strong&gt; • লক্ষ্মীপুর ডেবাডাঙ্গী বাজার থেকে ১০০ মিটার পূর্বে, রহিমানপুর, ঠাকুরগাঁও।
+
+      &lt;/div&gt;
+
+      &lt;div class=&quot;row-wrap&quot;&gt;
+
+        &lt;span&gt;যোগাযোগ: &lt;strong&gt;01723157007&lt;/strong&gt;, &lt;strong&gt;01721106049&lt;/strong&gt;&lt;/span&gt;
+
+        &lt;span&gt;•&lt;/span&gt;
+
+        &lt;span&gt;Created by &lt;a href=&quot;https://www.instagram.com/nrnishat07/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; class=&quot;footer-link&quot;&gt;Instagram @nrnishat07&lt;/a&gt;&lt;/span&gt;
+
+      &lt;/div&gt;
+
+    &lt;/div&gt;
+
+  &lt;/footer&gt;
+
+
+
+  &lt;!-- Printable Result Card --&gt;
+
+  &lt;div id=&quot;printableResultCard&quot; class=&quot;print-only-card&quot;&gt;
+
+    &lt;div class=&quot;p-header&quot;&gt;
+
+      &lt;h1&gt;হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র&lt;/h1&gt;
+
+      &lt;p&gt;আদিবা এডুটেক অ্যান্ড লার্নিং হোম • লক্ষ্মীপুর ডেবাডাঙ্গী বাজার থেকে ১০০ মিটার পূর্বে, রহিমানপুর, ঠাকুরগাঁও&lt;/p&gt;
+
+      &lt;p&gt;যোগাযোগ: 01723157007, 01721106049&lt;/p&gt;
+
+      &lt;div id=&quot;printPassBadge&quot; class=&quot;p-badge&quot;&gt;বিজয় ৫২ বাংলা টাইপিং মূল্যায়ন&lt;/div&gt;
+
+    &lt;/div&gt;
+
+    &lt;table class=&quot;p-meta-table&quot;&gt;
+
+      &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;শিক্ষার্থীর নাম:&lt;/strong&gt; &lt;span id=&quot;printStudentName&quot;&gt;-&lt;/span&gt;&lt;/td&gt;
+
+        &lt;td&gt;&lt;strong&gt;রোল / ব্যাচ:&lt;/strong&gt; &lt;span id=&quot;printStudentBatch&quot;&gt;-&lt;/span&gt;&lt;/td&gt;
+
+      &lt;/tr&gt;
+
+      &lt;tr&gt;
+
+        &lt;td&gt;&lt;strong&gt;পরীক্ষা / পাঠ:&lt;/strong&gt; &lt;span id=&quot;printLessonName&quot;&gt;-&lt;/span&gt;&lt;/td&gt;
+
+        &lt;td&gt;&lt;strong&gt;তারিখ:&lt;/strong&gt; &lt;span id=&quot;printExamDate&quot;&gt;-&lt;/span&gt;&lt;/td&gt;
+
+      &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    &lt;table class=&quot;p-score-table&quot;&gt;
+
+      &lt;thead&gt;
+
+        &lt;tr&gt;
+
+          &lt;th&gt;গতি (WPM)&lt;/th&gt;
+
+          &lt;th&gt;নির্ভুলতা&lt;/th&gt;
+
+          &lt;th&gt;মোট ভুল&lt;/th&gt;
+
+          &lt;th&gt;সময়&lt;/th&gt;
+
+          &lt;th&gt;মানদণ্ড&lt;/th&gt;
+
+        &lt;/tr&gt;
+
+      &lt;/thead&gt;
+
+      &lt;tbody&gt;
+
+        &lt;tr&gt;
+
+          &lt;td id=&quot;printWpm&quot;&gt;0&lt;/td&gt;
+
+          &lt;td id=&quot;printAcc&quot;&gt;0%&lt;/td&gt;
+
+          &lt;td id=&quot;printErr&quot;&gt;0&lt;/td&gt;
+
+          &lt;td id=&quot;printTime&quot;&gt;00:00&lt;/td&gt;
+
+          &lt;td id=&quot;printSkill&quot;&gt;বেসিক&lt;/td&gt;
+
+        &lt;/tr&gt;
+
+      &lt;/tbody&gt;
+
+    &lt;/table&gt;
+
+    &lt;div id=&quot;printReportTableWrap&quot; style=&quot;display: none; margin-bottom: 1.5rem;&quot;&gt;&lt;/div&gt;
+
+    &lt;p style=&quot;font-size: 0.85rem; color: #475569; text-align: center;&quot;&gt;
+
+      সরকারি চাকরি মানদণ্ড: সর্বনিম্ন ২০+ WPM এবং ৯০%+ নির্ভুলতা (বিজয় ৫২ ক্লাসিক কিবোর্ড)।
+
+    &lt;/p&gt;
+
+    &lt;div class=&quot;p-sign&quot;&gt;
+
+      &lt;div&gt;শিক্ষার্থীর স্বাক্ষর&lt;/div&gt;
+
+      &lt;div&gt;প্রশিক্ষক / পরিচালকের স্বাক্ষর&lt;/div&gt;
+
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+
+
+
+  &lt;!-- Toast --&gt;
+
+  &lt;div id=&quot;toast&quot; class=&quot;toast toast-hidden&quot;&gt;&lt;/div&gt;
+
+
+
+  &lt;script&gt;
+
+    (function () {
+
+      const STORAGE_KEY_HISTORY = &quot;huda_bijoy_history_v1&quot;;
+
+      const STORAGE_KEY_PREFS = &quot;huda_bijoy_prefs_v1&quot;;
+
+      const STORAGE_KEY_PROGRESS = &quot;huda_bijoy_progress_v1&quot;;
+
+
+
+      // Exact Bijoy 52 Classic mapping: physical English key -&gt; Bangla glyph
+
+      const BIJOY_CHAR = {
+
+        &quot;1&quot;: &quot;১&quot;, &quot;2&quot;: &quot;২&quot;, &quot;3&quot;: &quot;৩&quot;, &quot;4&quot;: &quot;৪&quot;, &quot;5&quot;: &quot;৫&quot;,
+
+        &quot;6&quot;: &quot;৬&quot;, &quot;7&quot;: &quot;৭&quot;, &quot;8&quot;: &quot;৮&quot;, &quot;9&quot;: &quot;৯&quot;, &quot;0&quot;: &quot;০&quot;,
+
+        &quot;q&quot;: &quot;ঙ&quot;, &quot;Q&quot;: &quot;ং&quot;,
+
+        &quot;w&quot;: &quot;য&quot;, &quot;W&quot;: &quot;য়&quot;,
+
+        &quot;e&quot;: &quot;ড&quot;, &quot;E&quot;: &quot;ঢ&quot;,
+
+        &quot;r&quot;: &quot;প&quot;, &quot;R&quot;: &quot;ফ&quot;,
+
+        &quot;t&quot;: &quot;ট&quot;, &quot;T&quot;: &quot;ঠ&quot;,
+
+        &quot;y&quot;: &quot;চ&quot;, &quot;Y&quot;: &quot;ছ&quot;,
+
+        &quot;u&quot;: &quot;জ&quot;, &quot;U&quot;: &quot;ঝ&quot;,
+
+        &quot;i&quot;: &quot;হ&quot;, &quot;I&quot;: &quot;ঞ&quot;,
+
+        &quot;o&quot;: &quot;গ&quot;, &quot;O&quot;: &quot;ঘ&quot;,
+
+        &quot;p&quot;: &quot;ড়&quot;, &quot;P&quot;: &quot;ঢ়&quot;,
+
+        &quot;a&quot;: &quot;ৃ&quot;, &quot;A&quot;: &quot;র্&quot;,
+
+        &quot;s&quot;: &quot;ু&quot;, &quot;S&quot;: &quot;ূ&quot;,
+
+        &quot;d&quot;: &quot;ি&quot;, &quot;D&quot;: &quot;ী&quot;,
+
+        &quot;f&quot;: &quot;া&quot;, &quot;F&quot;: &quot;অ&quot;,
+
+        &quot;g&quot;: &quot;্&quot;, &quot;G&quot;: &quot;।&quot;,
+
+        &quot;h&quot;: &quot;ব&quot;, &quot;H&quot;: &quot;ভ&quot;,
+
+        &quot;j&quot;: &quot;ক&quot;, &quot;J&quot;: &quot;খ&quot;,
+
+        &quot;k&quot;: &quot;ত&quot;, &quot;K&quot;: &quot;থ&quot;,
+
+        &quot;l&quot;: &quot;দ&quot;, &quot;L&quot;: &quot;ধ&quot;,
+
+        &quot;z&quot;: &quot;্র&quot;, &quot;Z&quot;: &quot;্য&quot;,
+
+        &quot;x&quot;: &quot;ও&quot;, &quot;X&quot;: &quot;ৗ&quot;,
+
+        &quot;c&quot;: &quot;ে&quot;, &quot;C&quot;: &quot;ৈ&quot;,
+
+        &quot;v&quot;: &quot;র&quot;, &quot;V&quot;: &quot;ল&quot;,
+
+        &quot;b&quot;: &quot;ন&quot;, &quot;B&quot;: &quot;ণ&quot;,
+
+        &quot;n&quot;: &quot;স&quot;, &quot;N&quot;: &quot;ষ&quot;,
+
+        &quot;m&quot;: &quot;ম&quot;, &quot;M&quot;: &quot;শ&quot;,
+
+        &quot;;&quot;: &quot;;&quot;, &quot;,&quot;: &quot;,&quot;, &quot;.&quot;: &quot;.&quot;, &quot;-&quot;: &quot;-&quot;,
+
+        &quot; &quot;: &quot;␣&quot;
+
+      };
+
+
+
+      const LEFT_HAND_KEYS = new Set([&quot;1&quot;,&quot;2&quot;,&quot;3&quot;,&quot;4&quot;,&quot;5&quot;,&quot;q&quot;,&quot;w&quot;,&quot;e&quot;,&quot;r&quot;,&quot;t&quot;,&quot;a&quot;,&quot;s&quot;,&quot;d&quot;,&quot;f&quot;,&quot;g&quot;,&quot;z&quot;,&quot;x&quot;,&quot;c&quot;,&quot;v&quot;,&quot;b&quot;]);
+
+
+
+      const FINGER_HINTS = {
+
+        a: &quot;বাম কনিষ্ঠা&quot;, s: &quot;বাম অনামিকা&quot;, d: &quot;বাম মধ্যমা&quot;, f: &quot;বাম তর্জনী&quot;, g: &quot;বাম তর্জনী (ডানে)&quot;,
+
+        h: &quot;ডান তর্জনী (বামে)&quot;, j: &quot;ডান তর্জনী&quot;, k: &quot;ডান মধ্যমা&quot;, l: &quot;ডান অনামিকা&quot;,
+
+        q: &quot;বাম কনিষ্ঠা&quot;, w: &quot;বাম অনামিকা&quot;, e: &quot;বাম মধ্যমা&quot;, r: &quot;বাম তর্জনী&quot;, t: &quot;বাম তর্জনী&quot;,
+
+        y: &quot;ডান তর্জনী&quot;, u: &quot;ডান তর্জনী&quot;, i: &quot;ডান মধ্যমা&quot;, o: &quot;ডান অনামিকা&quot;, p: &quot;ডান কনিষ্ঠা&quot;,
+
+        z: &quot;বাম কনিষ্ঠা&quot;, x: &quot;বাম অনামিকা&quot;, c: &quot;বাম মধ্যমা&quot;, v: &quot;বাম তর্জনী&quot;, b: &quot;বাম তর্জনী&quot;,
+
+        n: &quot;ডান তর্জনী&quot;, m: &quot;ডান তর্জনী&quot;,
+
+        &quot;1&quot;: &quot;বাম কনিষ্ঠা&quot;, &quot;2&quot;: &quot;বাম অনামিকা&quot;, &quot;3&quot;: &quot;বাম মধ্যমা&quot;, &quot;4&quot;: &quot;বাম তর্জনী&quot;, &quot;5&quot;: &quot;বাম তর্জনী&quot;,
+
+        &quot;6&quot;: &quot;ডান তর্জনী&quot;, &quot;7&quot;: &quot;ডান তর্জনী&quot;, &quot;8&quot;: &quot;ডান মধ্যমা&quot;, &quot;9&quot;: &quot;ডান অনামিকা&quot;, &quot;0&quot;: &quot;ডান কনিষ্ঠা&quot;,
+
+        &quot;,&quot;: &quot;ডান মধ্যমা&quot;, &quot;.&quot;: &quot;ডান অনামিকা&quot;, &quot;;&quot;: &quot;ডান কনিষ্ঠা&quot;, &quot;-&quot;: &quot;ডান কনিষ্ঠা&quot;,
+
+        &quot; &quot;: &quot;বৃদ্ধাঙ্গুল → Space&quot;
+
+      };
+
+
+
+      // Each line has: bn (target Bangla text to read) and keys (exact Bijoy 52 English keystrokes)
+
+      const LEVELS = [
+
+        {
+
+          id: &quot;home&quot;,
+
+          label: &quot;লেভেল ১: হোম রো&quot;,
+
+          tip: &quot;টিপ: F (া) ও J (ক)-তে তর্জনী রাখুন। g হলো হসন্ত/লিংক কী।&quot;,
+
+          activeRows: [&quot;home&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_home_1&quot;,
+
+              title: &quot;পাঠ ১: মূল প্যাটার্ন&quot;,
+
+              badge: &quot;asdfg hjkl&quot;,
+
+              lines: [
+
+                { bn: &quot;ৃুিা্ বকতদ ৃুিা্ বকতদ&quot;, keys: &quot;asdfg hjkl asdfg hjkl&quot; },
+
+                { bn: &quot;বকতদ ৃুিা্ দতকব ্ািুৃ&quot;, keys: &quot;hjkl asdfg lkjh gfdsa&quot; },
+
+                { bn: &quot;কক তক দক বক হহ&quot;, keys: &quot;jj kj lj hj ii&quot; },
+
+                { bn: &quot;কা কি কু কৃ তা তি তু&quot;, keys: &quot;jf dj sj aj kf dk sk&quot; },
+
+                { bn: &quot;বা বি বু দা দি দু&quot;, keys: &quot;hf dh sh lf dl sl&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_home_weak&quot;,
+
+              title: &quot;পাঠ ২: দুর্বল আঙুল ও ছন্দ&quot;,
+
+              badge: &quot;a s d f j k l&quot;,
+
+              lines: [
+
+                { bn: &quot;ৃৃ ুু িি াা&quot;, keys: &quot;aa ss dd ff&quot; },
+
+                { bn: &quot;কক তত দদ বব&quot;, keys: &quot;jj kk ll hh&quot; },
+
+                { bn: &quot;াক িত ুদ ৃব&quot;, keys: &quot;fj dk sl ah&quot; },
+
+                { bn: &quot;বকতদ বকতদ ািুৃ&quot;, keys: &quot;hjkl hjkl fdsa&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_home_2&quot;,
+
+              title: &quot;পাঠ ৩: সহজ শব্দ&quot;,
+
+              badge: &quot;ব ক ত দ হ া&quot;,
+
+              lines: [
+
+                { bn: &quot;বক কাক হাত দাত বাব&quot;, keys: &quot;hj jfj ifk lfk hfh&quot; },
+
+                { bn: &quot;ভাত থাল ধাক খাত খাব&quot;, keys: &quot;Hfk KfV Lfj Jfk Jfh&quot; },
+
+                { bn: &quot;তাহা বাবা দাদা কাকা&quot;, keys: &quot;kfif hfhf lflf jfjf&quot; },
+
+                { bn: &quot;দাদি কাকি বাদি&quot;, keys: &quot;lfdl jfdj hfdl&quot; },
+
+                { bn: &quot;কাত বাত ধাত খাক থাক&quot;, keys: &quot;jfk hfk Lfk Jfj Kfj&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_home_mix&quot;,
+
+              title: &quot;পাঠ ৪: দুই ও তিন অক্ষরের শব্দ&quot;,
+
+              badge: &quot;হোম রো প্রবাহ&quot;,
+
+              lines: [
+
+                { bn: &quot;কথা খাতা ভাতা ধাতা&quot;, keys: &quot;jKf Jfkf Hfkf Lfkf&quot; },
+
+                { bn: &quot;তাকা কাকা থাকা বাধা&quot;, keys: &quot;kfjf jfjf Kfjf hfLf&quot; },
+
+                { bn: &quot;হাতি বাতি দাতি কাকি&quot;, keys: &quot;ifkd hfkd lfkd jfkd&quot; },
+
+                { bn: &quot;তাহা বাবা থাকা দাদা&quot;, keys: &quot;kfif hfhf Kfjf lflf&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_home_3&quot;,
+
+              title: &quot;পাঠ ৫: Shift বর্ণ&quot;,
+
+              badge: &quot;অ ী ূ র্ খ থ ধ ভ ।&quot;,
+
+              lines: [
+
+                { bn: &quot;অ ী ূ র্ । খ থ ধ ভ&quot;, keys: &quot;F D S A G J K L H&quot; },
+
+                { bn: &quot;কথা ধাতু ভাতা খাতা&quot;, keys: &quot;jKf Lfks Hfkf Jfkf&quot; },
+
+                { bn: &quot;অতীত ভাত। কথা।&quot;, keys: &quot;FkDk HfkG jKfG&quot; },
+
+                { bn: &quot;ভালো। থাকা। ধাতা।&quot;, keys: &quot;HfvG KfjfG LfkfG&quot; }
+
+              ]
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          id: &quot;top&quot;,
+
+          label: &quot;লেভেল ২: টপ রো&quot;,
+
+          tip: &quot;টিপ: আঙুল উপরে তুলে q–p চাপুন এবং আবার হোম রো-তে ফিরিয়ে আনুন।&quot;,
+
+          activeRows: [&quot;home&quot;, &quot;top&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_top_1&quot;,
+
+              title: &quot;পাঠ ১: মূল প্যাটার্ন&quot;,
+
+              badge: &quot;ঙ য ড প ট চ জ হ গ ড়&quot;,
+
+              lines: [
+
+                { bn: &quot;ঙ য ড প ট চ জ হ গ ড়&quot;, keys: &quot;q w e r t y u i o p&quot; },
+
+                { bn: &quot;ঙযডপট পহগজচ&quot;, keys: &quot;qwert poiuy&quot; },
+
+                { bn: &quot;ং য় ঢ ফ ঠ ছ ঝ ঞ ঘ ঢ়&quot;, keys: &quot;Q W E R T Y U I O P&quot; },
+
+                { bn: &quot;টপ চট ডট গড় পড়&quot;, keys: &quot;tr yt et op rp&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_top_2&quot;,
+
+              title: &quot;পাঠ ২: টপ + হোম শব্দ&quot;,
+
+              badge: &quot;বাস্তব শব্দ&quot;,
+
+              lines: [
+
+                { bn: &quot;পট চট টক জগ গজ&quot;, keys: &quot;rt yt tj uo ou&quot; },
+
+                { bn: &quot;কাজ গাছ ছাতা পাতা টাকা&quot;, keys: &quot;jfu ofY Yfkf rfkf tfjf&quot; },
+
+                { bn: &quot;পাপ তাপ চাপ ঘাট মাঠ&quot;, keys: &quot;rfr kfr yfr OfT mfT&quot; },
+
+                { bn: &quot;পাখি হাত ধাপ ফট&quot;, keys: &quot;rfJd ifk Lfr Rt&quot; },
+
+                { bn: &quot;গাছ পাট কাঠ চাট হাট&quot;, keys: &quot;ofY rft jfT yft ift&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_top_shift&quot;,
+
+              title: &quot;পাঠ ৩: Shift বর্ণ অনুশীলন&quot;,
+
+              badge: &quot;ং য় ঢ ফ ঠ ছ ঝ ঘ&quot;,
+
+              lines: [
+
+                { bn: &quot;ফট ছট ঝট ঘট ঠক&quot;, keys: &quot;Rt Yt Ut Ot Tj&quot; },
+
+                { bn: &quot;ছাতা ঘাটা পাঠা ফাটা&quot;, keys: &quot;Yfkf Oftf rfTf Rftf&quot; },
+
+                { bn: &quot;ঘর ঝড় ঢাক ঠাট&quot;, keys: &quot;Ov Up EfJ Tft&quot; },
+
+                { bn: &quot;রং বং ঢং জং ঠং&quot;, keys: &quot;vQ hQ EQ uQ TQ&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_top_3&quot;,
+
+              title: &quot;পাঠ ৪: ছোট বাক্য&quot;,
+
+              badge: &quot;দাঁড়ি = Shift + G&quot;,
+
+              lines: [
+
+                { bn: &quot;কাজ করা। পাতা।&quot;, keys: &quot;jfu jvfG rfkfG&quot; },
+
+                { bn: &quot;গাছ ও পাতা।&quot;, keys: &quot;ofY x rfkfG&quot; },
+
+                { bn: &quot;ছাতা ধাপ টাকা।&quot;, keys: &quot;Yfkf Lfr tfjfG&quot; },
+
+                { bn: &quot;পাঠ করা ভালো কাজ।&quot;, keys: &quot;rfT jvf Hfv jfuG&quot; }
+
+              ]
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          id: &quot;bottom&quot;,
+
+          label: &quot;লেভেল ৩: বটম রো&quot;,
+
+          tip: &quot;টিপ: বিজয়ে এ-কার (c) এবং ঐ-কার (C) সবসময় বর্ণের আগে চাপতে হয়।&quot;,
+
+          activeRows: [&quot;home&quot;, &quot;bottom&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_bot_1&quot;,
+
+              title: &quot;পাঠ ১: মূল প্যাটার্ন&quot;,
+
+              badge: &quot;র ন স ম ল ণ ষ শ&quot;,
+
+              lines: [
+
+                { bn: &quot;র ন স ম ল ণ ষ শ&quot;, keys: &quot;v b n m V B N M&quot; },
+
+                { bn: &quot;মন বন নর সম কম&quot;, keys: &quot;mb hb bv nm jm&quot; },
+
+                { bn: &quot;নাম দাম মান গান ধান&quot;, keys: &quot;bfm lfm mfb ofb Lfb&quot; },
+
+                { bn: &quot;রন সন লম শম ষম&quot;, keys: &quot;vb nb Vm Mm Nm&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_bot_words&quot;,
+
+              title: &quot;পাঠ ২: বটম + হোম শব্দ&quot;,
+
+              badge: &quot;বাস্তব শব্দ&quot;,
+
+              lines: [
+
+                { bn: &quot;মালা বালা তালা ডালা&quot;, keys: &quot;mfVf hfVf kfVf efVf&quot; },
+
+                { bn: &quot;সাদা বাধা কাদা পাদা&quot;, keys: &quot;nflf hfLf jflf rflf&quot; },
+
+                { bn: &quot;রাত ভাত হাত কাত সাত&quot;, keys: &quot;vfk Hfk ifk jfk nfk&quot; },
+
+                { bn: &quot;মান দান বান গান পান&quot;, keys: &quot;mfb lfb hfb ofb rfb&quot; },
+
+                { bn: &quot;কান টান ধান যান শান&quot;, keys: &quot;jfb tfb Lfb wfb Mfb&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_bot_2&quot;,
+
+              title: &quot;পাঠ ৩: এ-কার ও ঐ-কার&quot;,
+
+              badge: &quot;c = ে, C = ৈ&quot;,
+
+              lines: [
+
+                { bn: &quot;কে বে মে নে রে সে&quot;, keys: &quot;cj ch cm cb cv cn&quot; },
+
+                { bn: &quot;দেশ বেশ রেল বেলা খেলা&quot;, keys: &quot;clM chM cvV chVf cJVf&quot; },
+
+                { bn: &quot;ছেলে মেয়ে তবে সবে&quot;, keys: &quot;cYcV cmcW khc ch&quot; },
+
+                { bn: &quot;তৈরি বৈশাখ মৈত্রী শৈলী&quot;, keys: &quot;Ckvd ChMfJ CmkzD CMVD&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_bot_3&quot;,
+
+              title: &quot;পাঠ ৪: ছোট বাক্য ও প্রবাহ&quot;,
+
+              badge: &quot;প্রবাহ অনুশীলন&quot;,
+
+              lines: [
+
+                { bn: &quot;আমার নাম রহিম।&quot;, keys: &quot;gfmfv bfm cvdmG&quot; },
+
+                { bn: &quot;সে দেশ ভালোবাসে।&quot;, keys: &quot;cn clM HfvcbnG&quot; },
+
+                { bn: &quot;মন ভালো রাখ।&quot;, keys: &quot;mb Hfv vfJ G&quot; },
+
+                { bn: &quot;বেলা শেষ হলে খেলা।&quot;, keys: &quot;chVf cMN icV cJVfG&quot; }
+
+              ]
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          id: &quot;vowels&quot;,
+
+          label: &quot;লেভেল ৪: স্বরবর্ণ ও ফলা&quot;,
+
+          tip: &quot;টিপ: g (হসন্ত) চেপে কার চাপলে স্বরবর্ণ হয় — যেমন g+f = আ, g+d = ই।&quot;,
+
+          activeRows: [&quot;home&quot;, &quot;top&quot;, &quot;bottom&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_vow_1&quot;,
+
+              title: &quot;পাঠ ১: সব স্বরবর্ণ&quot;,
+
+              badge: &quot;অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ&quot;,
+
+              lines: [
+
+                { bn: &quot;অ আ ই ঈ উ ঊ&quot;, keys: &quot;F gf gd gD gs gS&quot; },
+
+                { bn: &quot;ঋ এ ঐ ও ঔ&quot;, keys: &quot;ga gc gC x gX&quot; },
+
+                { bn: &quot;আম ইট ঈদ উট এক ওজন&quot;, keys: &quot;gfm gdt gDl gst gj xub&quot; },
+
+                { bn: &quot;আলো ইলিশ ঊষা ঐক্য&quot;, keys: &quot;gfVx gdVdM gSNf gCjgZ&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_vow_2&quot;,
+
+              title: &quot;পাঠ ২: র-ফলা ও য-ফলা&quot;,
+
+              badge: &quot;z = ্র, Z = ্য&quot;,
+
+              lines: [
+
+                { bn: &quot;প্র ক্র ত্র ব্র গ্র শ্র&quot;, keys: &quot;rgz jgz kgz hgz ogz Mgz&quot; },
+
+                { bn: &quot;গ্রাম প্রাণ ত্রাণ ক্রম&quot;, keys: &quot;ogzfm rgzfB kgzfB jgzm&quot; },
+
+                { bn: &quot;ব্য ন্য ম্য ত্য দ্য&quot;, keys: &quot;hZ bZ mZ kZ lZ&quot; },
+
+                { bn: &quot;ব্যবসা ধন্য মান্য সত্য&quot;, keys: &quot;hZhnf LbZ mfbZ nkZ&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_vow_ref&quot;,
+
+              title: &quot;পাঠ ৩: রেফ ও অনুস্বার&quot;,
+
+              badge: &quot;A = র্, Q = ং&quot;,
+
+              lines: [
+
+                { bn: &quot;কর্ম ধর্ম মর্ম বর্ম&quot;, keys: &quot;jmA LmA mmA hmA&quot; },
+
+                { bn: &quot;বর্ষ হর্ষ ফর্দ গর্ব&quot;, keys: &quot;hNA iNA RlA hA&quot; },
+
+                { bn: &quot;বাংলা অংক রং সং&quot;, keys: &quot;hfQVf FQj vQ nQ&quot; },
+
+                { bn: &quot;অর্থ পূর্ব দীর্ঘ সর্ব&quot;, keys: &quot;FKA rSA lDOA nA&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_vow_3&quot;,
+
+              title: &quot;পাঠ ৪: দৈনন্দিন বাংলা বাক্য&quot;,
+
+              badge: &quot;অভ্যাস অনুশীলন&quot;,
+
+              lines: [
+
+                { bn: &quot;বাংলাদেশ আমার দেশ।&quot;, keys: &quot;hfQVclM gfmfv clM G&quot; },
+
+                { bn: &quot;আকাশ বাতাস ও মাটি।&quot;, keys: &quot;gfjfM hfkfn x mftd G&quot; },
+
+                { bn: &quot;আমি প্রতিদিন পড়ি।&quot;, keys: &quot;gfmd rgzkdldb rpd G&quot; },
+
+                { bn: &quot;সত্য কথা বলা ভালো।&quot;, keys: &quot;nkZ jKf hVf HfvG&quot; }
+
+              ]
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          id: &quot;conjunct&quot;,
+
+          label: &quot;লেভেল ৫: যুক্তাক্ষর ও সংখ্যা&quot;,
+
+          tip: &quot;টিপ: দুটি বর্ণের মাঝে g (লিংক) চাপলে যুক্তাক্ষর তৈরি হয়।&quot;,
+
+          activeRows: [&quot;num&quot;, &quot;home&quot;, &quot;top&quot;, &quot;bottom&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_con_1&quot;,
+
+              title: &quot;পাঠ ১: বাংলা সংখ্যা ও তারিখ&quot;,
+
+              badge: &quot;১–০&quot;,
+
+              lines: [
+
+                { bn: &quot;১২৩৪৫ ৬৭৮৯০&quot;, keys: &quot;12345 67890&quot; },
+
+                { bn: &quot;০১৭২৩-১৫৭০০৭&quot;, keys: &quot;01723-157007&quot; },
+
+                { bn: &quot;০১৭২১-১০৬০৪৯&quot;, keys: &quot;01721-106049&quot; },
+
+                { bn: &quot;তারিখ ২১-১২-২০২৬&quot;, keys: &quot;kfvdJ 21-12-2026&quot; },
+
+                { bn: &quot;ব্যাচ ১৫ রুম ২&quot;, keys: &quot;hZfy 15 vsm 2&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_con_2&quot;,
+
+              title: &quot;পাঠ ২: জনপ্রিয় যুক্তাক্ষর ১&quot;,
+
+              badge: &quot;ক্ত ন্দ ন্ত ক্ষ জ্ঞ&quot;,
+
+              lines: [
+
+                { bn: &quot;ক্ত ন্দ ন্ত ক্ষ জ্ঞ&quot;, keys: &quot;jgk bgb bgk jgN ugI&quot; },
+
+                { bn: &quot;রক্ত বন্ধ অন্তর শিক্ষা&quot;, keys: &quot;vjgk hbL gbgkv MdjgNf&quot; },
+
+                { bn: &quot;ভক্ত শান্ত বিজ্ঞান অজ্ঞান&quot;, keys: &quot;Hjgk Mfbgk hdugfB FugfB&quot; },
+
+                { bn: &quot;শক্তি মুক্তি যুক্তি ভক্তি&quot;, keys: &quot;Mdjdg msdjdg wsdjdg Hjdg&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_con_2b&quot;,
+
+              title: &quot;পাঠ ৩: জনপ্রিয় যুক্তাক্ষর ২&quot;,
+
+              badge: &quot;স্ট স্প দ্ধ ত্ত ন্ন স্ক&quot;,
+
+              lines: [
+
+                { bn: &quot;স্ট স্প দ্ধ ত্ত ন্ন স্ক&quot;, keys: &quot;ngt ngr lgL kgk bgb ngj&quot; },
+
+                { bn: &quot;বুদ্ধি উত্তর উন্নতি স্পষ্ট&quot;, keys: &quot;hslgLd gskgv gsbdk ngregt&quot; },
+
+                { bn: &quot;স্কুল রাষ্ট্র চেষ্টা মিষ্টি&quot;, keys: &quot;ngjsV vfgNt cygtf mdngt&quot; },
+
+                { bn: &quot;বন্ধু সন্ধ্যা আনন্দ&quot;, keys: &quot;hbgLs nbgLZf gfbgl&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_con_3&quot;,
+
+              title: &quot;পাঠ ৪: অফিস ও কেন্দ্র শব্দ&quot;,
+
+              badge: &quot;অফিস অনুশীলন&quot;,
+
+              lines: [
+
+                { bn: &quot;কম্পিউটার প্রশিক্ষণ&quot;, keys: &quot;jmgdrgstfv rgzMdNgB&quot; },
+
+                { bn: &quot;হুদা কম্পিউটার কেন্দ্র&quot;, keys: &quot;isldf jmgdrgstfv cjgbgz&quot; },
+
+                { bn: &quot;ডিজিটাল দক্ষতা উন্নয়ন&quot;, keys: &quot;dudtfV ljgNkfs gsbWbb&quot; },
+
+                { bn: &quot;কারিগরি শিক্ষা ও সেবা&quot;, keys: &quot;jfvdojv MdjgNf x cnhf&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_con_form&quot;,
+
+              title: &quot;পাঠ ৫: ফর্ম ও তথ্য পূরণ&quot;,
+
+              badge: &quot;প্রাকটিক্যাল অনুশীলন&quot;,
+
+              lines: [
+
+                { bn: &quot;নাম রহিম। বয়স ২০।&quot;, keys: &quot;bfm cvdmG hWn 20G&quot; },
+
+                { bn: &quot;গ্রাম রহিমানপুর, ঠাকুরগাঁও।&quot;, keys: &quot;ogzfm cvdmfbrsv, TfjjsvofqxG&quot; },
+
+                { bn: &quot;মোবাইল ০১৭২৩-১৫৭০০৭&quot;, keys: &quot;cmfhfdV 01723-157007&quot; }
+
+              ]
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          id: &quot;speed&quot;,
+
+          label: &quot;লেভেল ৬: স্পিড টেস্ট&quot;,
+
+          tip: &quot;টিপ: তাড়াহুড়া না করে সমান ছন্দে নির্ভুলভাবে লিখুন।&quot;,
+
+          activeRows: [&quot;num&quot;, &quot;home&quot;, &quot;top&quot;, &quot;bottom&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_spd_1&quot;,
+
+              title: &quot;পাঠ ১: সাধারণ অনুচ্ছেদ&quot;,
+
+              badge: &quot;আনটাইমড&quot;,
+
+              lines: [
+
+                {
+
+                  bn: &quot;আমার নাম রহিম। আমি প্রতিদিন বাংলা টাইপিং অনুশীলন করি।&quot;,
+
+                  keys: &quot;gfmfv bfm cvdmG gfmd rgzkdldb hfQVf tfdrdq gbsMJVb jvdG&quot;
+
+                }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_spd_60&quot;,
+
+              title: &quot;পাঠ ২: ১ মিনিট টেস্ট&quot;,
+
+              badge: &quot;৬০ সেকেন্ড&quot;,
+
+              timed: true,
+
+              durationSec: 60,
+
+              lines: [
+
+                {
+
+                  bn: &quot;নিয়মিত অনুশীলন করলে বাংলা টাইপিং দ্রুত ও নির্ভুল হয়। কম্পিউটার প্রশিক্ষণ আজকের দিনে খুব জরুরি। সঠিক আঙুল ব্যবহার করলে গতি বাড়ে।&quot;,
+
+                  keys: &quot;bdWmdk gbsMJVb jvcV hfQVf tfdrdq lzsk x bdHsv iWG jmgdrgstfv rgzMdNgB gfujv ldb Jsh usvvdG nTdJ gfQsV hZhifv jvcV ojd hfpcG&quot;
+
+                }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_spd_120&quot;,
+
+              title: &quot;পাঠ ৩: ২ মিনিট চ্যালেঞ্জ&quot;,
+
+              badge: &quot;১২০ সেকেন্ড&quot;,
+
+              timed: true,
+
+              durationSec: 120,
+
+              lines: [
+
+                {
+
+                  bn: &quot;হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র, ঠাকুরগাঁও। এখানে বেসিক থেকে অ্যাডভান্সড পর্যন্ত বাংলা ও ইংরেজি টাইপিং শেখানো হয়। প্রতিদিন ত্রিশ মিনিট অনুশীলন করলে সহজেই পঁচিশ থেকে পঁয়ত্রিশ শব্দ প্রতি মিনিটে লেখা সম্ভব।&quot;,
+
+                  keys: &quot;isldf jmgdrgstfv x jfvdojv rgzMdNgB cjgbgz, TfjjsvofqxG cJfb cchdjj cKcj gZfeHfbgne rZbgk hfQVf x dQcviu tfdrdq cMJfb iWG rgzkdldb kzdM mdbdj gbsMJVb jvcV nicsu rydM cKcj rWkzM Mhl rgzkd mdbdct cVJ nfHhgG&quot;
+
+                }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_spd_180&quot;,
+
+              title: &quot;পাঠ ৪: ৩ মিনিট চাকরি মক টেস্ট&quot;,
+
+              badge: &quot;১৮০ সেকেন্ড&quot;,
+
+              timed: true,
+
+              durationSec: 180,
+
+              lines: [
+
+                {
+
+                  bn: &quot;আধুনিক যুগে কম্পিউটার ও তথ্যপ্রযুক্তির জ্ঞান অপরিহার্য। সরকারি ও বেসরকারি চাকরির পরীক্ষায় বাংলা টাইপিং গতি অত্যন্ত গুরুত্বপূর্ণ। প্রতিদিন নিয়ম করে হোম রো, টপ রো এবং বটম রো অনুশীলন করলে হাতের গতি ও নির্ভুলতা দ্রুত বৃদ্ধি পায়। আমাদের লক্ষ্য প্রতিটি শিক্ষার্থীকে দক্ষ করে তোলা।&quot;,
+
+                  keys: &quot;gfLdbj wsco jmgdrgstfv x kKZrzuwgjdgv ugfB grvdifZA G nvjfvd x chnvjfvd yfjvdv rvDJfW hfQVf tfdrdq ojd gkZbgk oszvskgrSBG rgzkdldb bdWm jcv cim cv, tr cv chQ htm cv gbsMJVb jvcV ifkcv ojd x bdHvskf lzsk hald rfWG gfmflcv VjgNZ rgzkdld MdjgNfKdjc ljgN jcv ckVfG&quot;
+
+                }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_spd_300&quot;,
+
+              title: &quot;পাঠ ৫: ৫ মিনিট সরকারি চাকরি মক টেস্ট&quot;,
+
+              badge: &quot;৩০০ সেকেন্ড&quot;,
+
+              timed: true,
+
+              durationSec: 300,
+
+              lines: [
+
+                {
+
+                  bn: &quot;বাংলাদেশের সরকারি ও বেসরকারি চাকরির ব্যবহারিক পরীক্ষায় বাংলা টাইপিং দক্ষতা অত্যন্ত গুরুত্বপূর্ণ। একজন দক্ষ অফিস সহকারী বা কম্পিউটার অপারেটরকে নির্ভুল ও দ্রুতগতিতে দাপ্তরিক চিঠি, প্রতিবেদন ও আবেদনপত্র প্রস্তুত করতে হয়। বিজয় কিবোর্ডে হোম রো, টপ রো এবং বটম রো নিয়মিত অনুশীলন করলে হাতের আঙুলগুলো সহজেই সঠিক বাটন খুঁজে নেয়। টাইপিংয়ের সময় সবসময় কিবোর্ডের দিকে না তাকিয়ে পর্দার লেখার প্রতি মনোযোগ রাখা উচিত। প্রথমে নির্ভুলতাকে গুরুত্ব দিলে গতি ধীরে ধীরে স্বাভাবিকভাবেই বৃদ্ধি পায়। প্রতিদিন অন্তত ত্রিশ মিনিট অনুশীলন করলে যেকোনো শিক্ষার্থী পাঁচ মিনিটের সরকারি চাকরি মক টেস্টে খুব সহজেই ভালো ফলাফল অর্জন করতে পারে।&quot;,
+
+                  keys: &quot;hfQVclMcv nvjfvd x chnvjfvd yfjvdv hZhifvdj rvDJfW hfQVf tfdrdq ljgNkf gkZbgk oszvskgrSBG gjub ljgN gRdn nixjvD hf jmgdrgstfv grfvtvcj bdHsv x lzskokdcj lfrkdvj ydTd, rgzkhclb x gfhclbrcz rgznesk jvck iWG hduW jdhfce cim cv, tr cv chQ htm cv bdWmdk gbsMJVb jvcV ifkcv gfQsVosv niucd nTdJ hftb Jsu cbWG tfdrdqcv nmW nhnmW jdhfcecv ldcj bf kfjdcW rlfv cVJfv rgzkd mcbwcso vfJf gykG rgzKm bdHvskfcj oszsk hlvcV ojd LDcv LDcv nHfHfhjfchd hald rfWG rgzkdldb gbgkk kzdM mdbdj gbsMJVb jvcV cwjcbf MdjgNfKD rfy mdbdtcv nvjfvd yfjvd mj ctgt Jsh niucd Hfv RFfRV gzub jvck rfcVG&quot;
+
+                }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_spd_600&quot;,
+
+              title: &quot;পাঠ ৬: ১০ মিনিট সরকারি চাকরি মক টেস্ট&quot;,
+
+              badge: &quot;৬০০ সেকেন্ড&quot;,
+
+              timed: true,
+
+              durationSec: 600,
+
+              lines: [
+
+                {
+
+                  bn: &quot;বাংলাদেশের সরকারি ও বেসরকারি চাকরির ব্যবহারিক পরীক্ষায় বাংলা টাইপিং দক্ষতা অত্যন্ত গুরুত্বপূর্ণ। একজন দক্ষ অফিস সহকারী বা কম্পিউটার অপারেটরকে নির্ভুল ও দ্রুতগতিতে দাপ্তরিক চিঠি, প্রতিবেদন ও আবেদনপত্র প্রস্তুত করতে হয়। বিজয় কিবোর্ডে হোম রো, টপ রো এবং বটম রো নিয়মিত অনুশীলন করলে হাতের আঙুলগুলো সহজেই সঠিক বাটন খুঁজে নেয়। টাইপিংয়ের সময় সবসময় কিবোর্ডের দিকে না তাকিয়ে পর্দার লেখার প্রতি মনোযোগ রাখা উচিত। প্রথমে নির্ভুলতাকে গুরুত্ব দিলে গতি ধীরে ধীরে স্বাভাবিকভাবেই বৃদ্ধি পায়। তথ্যপ্রযুক্তির এই যুগে ডিজিটাল দক্ষতা ছাড়া ভালো কর্মসংস্থান গড়ে তোলা কঠিন। তাই প্রতিটি শিক্ষার্থীকে নিয়মিত বাংলা ও ইংরেজি টাইপিং অনুশীলন করতে হবে। হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র ঠাকুরগাঁও অঞ্চলের শিক্ষার্থীদের দক্ষ করে গড়ে তুলতে কাজ করে যাচ্ছে। প্রতিদিন ত্রিশ মিনিট থেকে এক ঘণ্টা মনোযোগ দিয়ে অনুশীলন করলে দশ মিনিটের সরকারি চাকরি মক টেস্টে খুব সহজেই ভালো ফলাফল ও উচ্চ গতি অর্জন করা সম্ভব। আত্মবিশ্বাস রাখুন, ভুল হলে আতঙ্কিত না হয়ে শান্ত মাথায় আবার টাইপ করুন এবং প্রতিদিন নিজের আগের রেকর্ড ভাঙার চেষ্টা করুন।&quot;,
+
+                  keys: &quot;hfQVclMcv nvjfvd x chnvjfvd yfjvdv hZhifvdj rvDJfW hfQVf tfdrdq ljgNkf gkZbgk oszvskgrSBG gjub ljgN gRdn nixjvD hf jmgdrgstfv grfvtvcj bdHsv x lzskokdcj lfrkdvj ydTd, rgzkhclb x gfhclbrcz rgznesk jvck iWG hduW jdhfce cim cv, tr cv chQ htm cv bdWmdk gbsMJVb jvcV ifkcv gfQsVosv niucd nTdJ hftb Jsu cbWG tfdrdqcv nmW nhnmW jdhfcecv ldcj bf kfjdcW rlfv cVJfv rgzkd mcbwcso vfJf gykG rgzKm bdHvskfcj oszsk hlvcV ojd LDcv LDcv nHfHfhjfchd hald rfWG kKZrzuwgjdgv cdg wsco dudtfV ljgNkf Yfpf Hfv jmAnQngKfb opc ckVf jTdBG kfd rgzkdld MdjgNfKDjc bdWmdk hfQVf x dQcviu tfdrdq gbsMJVb jvck ihcG isldf jmgdrgstfv x jfvdojv rgzMdNgB cjgbgz Tfjjsvofqx gbgyVcv MdjgNfKDlcv ljgN jcv opc ksVck jfu jcv wfYyG rgzkdldb kzdM mdbdj cKcj gj OBtf mcbwcso ldW gbsMJVb jvcV lM mdbdtcv nvjfvd yfjvd mj ctgt Jsh niucd Hfv RFfRV x gsygy ojd gzub jvf nfHhgG gfkgmhduMfn vfJsb, Hsv icV gfkgmdjk bf icW Mfbgk mfKfW gfhfv tfdrdq jvsb chQ rgzkdldb bducv gfojcv cvjeA Hfqfv cygtf jvsbG&quot;
+
+                }
+
+              ]
+
+            }
+
+          ]
+
+        },
+
+        {
+
+          id: &quot;office&quot;,
+
+          label: &quot;লেভেল ৭: অফিস ও চিঠি&quot;,
+
+          tip: &quot;টিপ: বাস্তব অফিস ও আবেদনপত্রের ভাষা অনুশীলন করে আত্মবিশ্বাস বাড়ান।&quot;,
+
+          activeRows: [&quot;num&quot;, &quot;home&quot;, &quot;top&quot;, &quot;bottom&quot;],
+
+          lessons: [
+
+            {
+
+              id: &quot;bijoy_off_1&quot;,
+
+              title: &quot;পাঠ ১: আবেদনপত্রের শুরু&quot;,
+
+              badge: &quot;অফিস ফরম্যাট&quot;,
+
+              lines: [
+
+                { bn: &quot;বরাবর, পরিচালক মহোদয়।&quot;, keys: &quot;hvfhv, rvdvfVj miclWG&quot; },
+
+                { bn: &quot;হুদা কম্পিউটার ও কারিগরি প্রশিক্ষণ কেন্দ্র।&quot;, keys: &quot;isldf jmgdrgstfv x jfvdojv rgzMdNgB cjgbgzG&quot; },
+
+                { bn: &quot;বিষয় ভর্তির আবেদন।&quot;, keys: &quot;hdNW Hkdv gfhclbG&quot; },
+
+                { bn: &quot;বিনীত নিবেদক, আপনার শিক্ষার্থী।&quot;, keys: &quot;hdbDk dbhcl j, gfmfv MdjgNfKDG&quot; }
+
+              ]
+
+            },
+
+            {
+
+              id: &quot;bijoy_off_2&quot;,
+
+              title: &quot;পাঠ ২: শুভেচ্ছা ও সাধারণ বার্তা&quot;,
+
+              badge: &quot;দৈনন্দিন ব্যবহার&quot;,
+
+              lines: [
+
+                { bn: &quot;আসসালামু আলাইকুম, কেমন আছেন।&quot;, keys: &quot;gfnmfVfm gffVfjsm, cjmb gfcYbG&quot; },
+
+                { bn: &quot;আজকের ক্লাস সকাল নয়টায় শুরু হবে।&quot;, keys: &quot;gfujv jgfM njfV bWtW Msvs ihcG&quot; },
+
+                { bn: &quot;সবাইকে অনেক ধন্যবাদ ও শুভেচ্ছা।&quot;, keys: &quot;nhfjcj gbj LbZhfl x MschYfG&quot; }
+
+              ]
+
+            }
+
+          ]
+
+        }
+
+      ];
+
+
+
+            const KEY_ROWS = [
+
+        {
+
+          rowId: &quot;num&quot;,
+
+          keys: [
+
+            { code: &quot;1&quot;, en: &quot;1&quot;, bn: &quot;১&quot;, bnShift: &quot;!&quot;, finger: &quot;finger-l-pinky&quot; },
+
+            { code: &quot;2&quot;, en: &quot;2&quot;, bn: &quot;২&quot;, bnShift: &quot;@&quot;, finger: &quot;finger-l-ring&quot; },
+
+            { code: &quot;3&quot;, en: &quot;3&quot;, bn: &quot;৩&quot;, bnShift: &quot;#&quot;, finger: &quot;finger-l-middle&quot; },
+
+            { code: &quot;4&quot;, en: &quot;4&quot;, bn: &quot;৪&quot;, bnShift: &quot;৳&quot;, finger: &quot;finger-l-index&quot; },
+
+            { code: &quot;5&quot;, en: &quot;5&quot;, bn: &quot;৫&quot;, bnShift: &quot;%&quot;, finger: &quot;finger-l-index&quot; },
+
+            { code: &quot;6&quot;, en: &quot;6&quot;, bn: &quot;৬&quot;, bnShift: &quot;^&quot;, finger: &quot;finger-r-index&quot; },
+
+            { code: &quot;7&quot;, en: &quot;7&quot;, bn: &quot;৭&quot;, bnShift: &quot;ঁ&quot;, finger: &quot;finger-r-index&quot; },
+
+            { code: &quot;8&quot;, en: &quot;8&quot;, bn: &quot;৮&quot;, bnShift: &quot;*&quot;, finger: &quot;finger-r-middle&quot; },
+
+            { code: &quot;9&quot;, en: &quot;9&quot;, bn: &quot;৯&quot;, bnShift: &quot;(&quot;, finger: &quot;finger-r-ring&quot; },
+
+            { code: &quot;0&quot;, en: &quot;0&quot;, bn: &quot;০&quot;, bnShift: &quot;)&quot;, finger: &quot;finger-r-pinky&quot; },
+
+            { code: &quot;-&quot;, en: &quot;-&quot;, bn: &quot;-&quot;, bnShift: &quot;_&quot;, finger: &quot;finger-r-pinky&quot; }
+
+          ]
+
+        },
+
+        {
+
+          rowId: &quot;top&quot;,
+
+          keys: [
+
+            { code: &quot;q&quot;, en: &quot;Q&quot;, bn: &quot;ঙ&quot;, bnShift: &quot;ং&quot;, finger: &quot;finger-l-pinky&quot; },
+
+            { code: &quot;w&quot;, en: &quot;W&quot;, bn: &quot;য&quot;, bnShift: &quot;য়&quot;, finger: &quot;finger-l-ring&quot; },
+
+            { code: &quot;e&quot;, en: &quot;E&quot;, bn: &quot;ড&quot;, bnShift: &quot;ঢ&quot;, finger: &quot;finger-l-middle&quot; },
+
+            { code: &quot;r&quot;, en: &quot;R&quot;, bn: &quot;প&quot;, bnShift: &quot;ফ&quot;, finger: &quot;finger-l-index&quot; },
+
+            { code: &quot;t&quot;, en: &quot;T&quot;, bn: &quot;ট&quot;, bnShift: &quot;ঠ&quot;, finger: &quot;finger-l-index&quot; },
+
+            { code: &quot;y&quot;, en: &quot;Y&quot;, bn: &quot;চ&quot;, bnShift: &quot;ছ&quot;, finger: &quot;finger-r-index&quot; },
+
+            { code: &quot;u&quot;, en: &quot;U&quot;, bn: &quot;জ&quot;, bnShift: &quot;ঝ&quot;, finger: &quot;finger-r-index&quot; },
+
+            { code: &quot;i&quot;, en: &quot;I&quot;, bn: &quot;হ&quot;, bnShift: &quot;ঞ&quot;, finger: &quot;finger-r-middle&quot; },
+
+            { code: &quot;o&quot;, en: &quot;O&quot;, bn: &quot;গ&quot;, bnShift: &quot;ঘ&quot;, finger: &quot;finger-r-ring&quot; },
+
+            { code: &quot;p&quot;, en: &quot;P&quot;, bn: &quot;ড়&quot;, bnShift: &quot;ঢ়&quot;, finger: &quot;finger-r-pinky&quot; }
+
+          ]
+
+        },
+
+        {
+
+          rowId: &quot;home&quot;,
+
+          keys: [
+
+            { code: &quot;a&quot;, en: &quot;A&quot;, bn: &quot;ৃ&quot;, bnShift: &quot;র্&quot;, finger: &quot;finger-l-pinky&quot;, home: true },
+
+            { code: &quot;s&quot;, en: &quot;S&quot;, bn: &quot;ু&quot;, bnShift: &quot;ূ&quot;, finger: &quot;finger-l-ring&quot;, home: true },
+
+            { code: &quot;d&quot;, en: &quot;D&quot;, bn: &quot;ি&quot;, bnShift: &quot;ী&quot;, finger: &quot;finger-l-middle&quot;, home: true },
+
+            { code: &quot;f&quot;, en: &quot;F&quot;, bn: &quot;া&quot;, bnShift: &quot;অ&quot;, finger: &quot;finger-l-index&quot;, home: true, bump: true },
+
+            { code: &quot;g&quot;, en: &quot;G&quot;, bn: &quot;্&quot;, bnShift: &quot;।&quot;, finger: &quot;finger-l-index&quot;, home: true },
+
+            { code: &quot;h&quot;, en: &quot;H&quot;, bn: &quot;ব&quot;, bnShift: &quot;ভ&quot;, finger: &quot;finger-r-index&quot;, home: true },
+
+            { code: &quot;j&quot;, en: &quot;J&quot;, bn: &quot;ক&quot;, bnShift: &quot;খ&quot;, finger: &quot;finger-r-index&quot;, home: true, bump: true },
+
+            { code: &quot;k&quot;, en: &quot;K&quot;, bn: &quot;ত&quot;, bnShift: &quot;থ&quot;, finger: &quot;finger-r-middle&quot;, home: true },
+
+            { code: &quot;l&quot;, en: &quot;L&quot;, bn: &quot;দ&quot;, bnShift: &quot;ধ&quot;, finger: &quot;finger-r-ring&quot;, home: true },
+
+            { code: &quot;;&quot;, en: &quot;;&quot;, bn: &quot;;&quot;, bnShift: &quot;:&quot;, finger: &quot;finger-r-pinky&quot;, home: true }
+
+          ]
+
+        },
+
+        {
+
+          rowId: &quot;bottom&quot;,
+
+          keys: [
+
+            { code: &quot;shift_l&quot;, label: &quot;Shift&quot;, finger: &quot;finger-l-pinky&quot;, extraClass: &quot;kbd-key-shift&quot; },
+
+            { code: &quot;z&quot;, en: &quot;Z&quot;, bn: &quot;্র&quot;, bnShift: &quot;্য&quot;, finger: &quot;finger-l-pinky&quot; },
+
+            { code: &quot;x&quot;, en: &quot;X&quot;, bn: &quot;ও&quot;, bnShift: &quot;ৗ&quot;, finger: &quot;finger-l-ring&quot; },
+
+            { code: &quot;c&quot;, en: &quot;C&quot;, bn: &quot;ে&quot;, bnShift: &quot;ৈ&quot;, finger: &quot;finger-l-middle&quot; },
+
+            { code: &quot;v&quot;, en: &quot;V&quot;, bn: &quot;র&quot;, bnShift: &quot;ল&quot;, finger: &quot;finger-l-index&quot; },
+
+            { code: &quot;b&quot;, en: &quot;B&quot;, bn: &quot;ন&quot;, bnShift: &quot;ণ&quot;, finger: &quot;finger-l-index&quot; },
+
+            { code: &quot;n&quot;, en: &quot;N&quot;, bn: &quot;স&quot;, bnShift: &quot;ষ&quot;, finger: &quot;finger-r-index&quot; },
+
+            { code: &quot;m&quot;, en: &quot;M&quot;, bn: &quot;ম&quot;, bnShift: &quot;শ&quot;, finger: &quot;finger-r-index&quot; },
+
+            { code: &quot;,&quot;, en: &quot;,&quot;, bn: &quot;,&quot;, bnShift: &quot;&lt;&quot;, finger: &quot;finger-r-middle&quot; },
+
+            { code: &quot;.&quot;, en: &quot;.&quot;, bn: &quot;.&quot;, bnShift: &quot;&gt;&quot;, finger: &quot;finger-r-ring&quot; },
+
+            { code: &quot;shift_r&quot;, label: &quot;Shift&quot;, finger: &quot;finger-r-pinky&quot;, extraClass: &quot;kbd-key-shift&quot; }
+
+          ]
+
+        },
+
+        {
+
+          rowId: &quot;space&quot;,
+
+          keys: [
+
+            { code: &quot; &quot;, label: &quot;Spacebar (স্পেস)&quot;, finger: &quot;finger-thumb&quot;, extraClass: &quot;kbd-key-space&quot; }
+
+          ]
+
+        }
+
+      ];
+
+
+
+      const state = {
+
+        levelIndex: 0,
+
+        lessonIndex: 0,
+
+        lineIndex: 0,
+
+        charIndex: 0,
+
+        typedStatus: [],
+
+        started: false,
+
+        finished: false,
+
+        startTimeMs: 0,
+
+        elapsedSec: 0,
+
+        totalKeystrokes: 0,
+
+        correctKeystrokes: 0,
+
+        errorCount: 0,
+
+        timerId: null,
+
+        soundOn: true,
+
+        showKeyLabels: true,
+
+        keyboardOn: true,
+
+        darkMode: false,
+
+        history: [],
+
+        completedLessons: {},
+
+        confirmResetArm: false,
+
+        audioCtx: null
+
+      };
+
+
+
+      const els = {
+
+        levelTabs: document.getElementById(&quot;levelTabs&quot;),
+
+        lessonTabs: document.getElementById(&quot;lessonTabs&quot;),
+
+        lessonMetaBadge: document.getElementById(&quot;lessonMetaBadge&quot;),
+
+        levelTipText: document.getElementById(&quot;levelTipText&quot;),
+
+        studentRankBadge: document.getElementById(&quot;studentRankBadge&quot;),
+
+        courseProgressText: document.getElementById(&quot;courseProgressText&quot;),
+
+        courseProgressBar: document.getElementById(&quot;courseProgressBar&quot;),
+
+        continueCourseBtn: document.getElementById(&quot;continueCourseBtn&quot;),
+
+        toggleRoadmapBtn: document.getElementById(&quot;toggleRoadmapBtn&quot;),
+
+        roadmapPanel: document.getElementById(&quot;roadmapPanel&quot;),
+
+        resetProgressBtn: document.getElementById(&quot;resetProgressBtn&quot;),
+
+        statWpm: document.getElementById(&quot;statWpm&quot;),
+
+        statAcc: document.getElementById(&quot;statAcc&quot;),
+
+        statErr: document.getElementById(&quot;statErr&quot;),
+
+        statTimerLabel: document.getElementById(&quot;statTimerLabel&quot;),
+
+        statTime: document.getElementById(&quot;statTime&quot;),
+
+        statBestWpm: document.getElementById(&quot;statBestWpm&quot;),
+
+        typingCard: document.getElementById(&quot;typingCard&quot;),
+
+        hiddenTypingInput: document.getElementById(&quot;hiddenTypingInput&quot;),
+
+        currentLessonTitle: document.getElementById(&quot;currentLessonTitle&quot;),
+
+        subLineCounter: document.getElementById(&quot;subLineCounter&quot;),
+
+        prevLineBtn: document.getElementById(&quot;prevLineBtn&quot;),
+
+        nextLineBtn: document.getElementById(&quot;nextLineBtn&quot;),
+
+        restartBtn: document.getElementById(&quot;restartBtn&quot;),
+
+        progressBar: document.getElementById(&quot;progressBar&quot;),
+
+        banglaPreviewText: document.getElementById(&quot;banglaPreviewText&quot;),
+
+        promptDisplay: document.getElementById(&quot;promptDisplay&quot;),
+
+        fingerHint: document.getElementById(&quot;fingerHint&quot;),
+
+        focusStatus: document.getElementById(&quot;focusStatus&quot;),
+
+        resultBanner: document.getElementById(&quot;resultBanner&quot;),
+
+        skillBadge: document.getElementById(&quot;skillBadge&quot;),
+
+        resultSummaryText: document.getElementById(&quot;resultSummaryText&quot;),
+
+        retryLessonBtn: document.getElementById(&quot;retryLessonBtn&quot;),
+
+        nextLessonBtn: document.getElementById(&quot;nextLessonBtn&quot;),
+
+        keyboardSection: document.getElementById(&quot;keyboardSection&quot;),
+
+        virtualKeyboard: document.getElementById(&quot;virtualKeyboard&quot;),
+
+        toggleSoundBtn: document.getElementById(&quot;toggleSoundBtn&quot;),
+
+        toggleKeyLabelBtn: document.getElementById(&quot;toggleKeyLabelBtn&quot;),
+
+        toggleKbdBtn: document.getElementById(&quot;toggleKbdBtn&quot;),
+
+        copyHtmlBtn: document.getElementById(&quot;copyHtmlBtn&quot;),
+
+        toggleThemeBtn: document.getElementById(&quot;toggleThemeBtn&quot;),
+
+        historyContainer: document.getElementById(&quot;historyContainer&quot;),
+
+        clearHistoryBtn: document.getElementById(&quot;clearHistoryBtn&quot;),
+
+        printResultBtn: document.getElementById(&quot;printResultBtn&quot;),
+
+        studentNameInput: document.getElementById(&quot;studentNameInput&quot;),
+
+        studentBatchInput: document.getElementById(&quot;studentBatchInput&quot;),
+
+        topStudentNameInput: document.getElementById(&quot;topStudentNameInput&quot;),
+
+        topStudentBatchInput: document.getElementById(&quot;topStudentBatchInput&quot;),
+
+        saveStudentBtn: document.getElementById(&quot;saveStudentBtn&quot;),
+
+        rosterCountText: document.getElementById(&quot;rosterCountText&quot;),
+
+        studentRosterChips: document.getElementById(&quot;studentRosterChips&quot;),
+
+        printStudentName: document.getElementById(&quot;printStudentName&quot;),
+
+        printStudentBatch: document.getElementById(&quot;printStudentBatch&quot;),
+
+        printLessonName: document.getElementById(&quot;printLessonName&quot;),
+
+        printExamDate: document.getElementById(&quot;printExamDate&quot;),
+
+        printPassBadge: document.getElementById(&quot;printPassBadge&quot;),
+
+        printWpm: document.getElementById(&quot;printWpm&quot;),
+
+        printAcc: document.getElementById(&quot;printAcc&quot;),
+
+        printErr: document.getElementById(&quot;printErr&quot;),
+
+        printTime: document.getElementById(&quot;printTime&quot;),
+
+        printSkill: document.getElementById(&quot;printSkill&quot;),
+
+        printHistoryBtn: document.getElementById(&quot;printHistoryBtn&quot;),
+
+        printReportTableWrap: document.getElementById(&quot;printReportTableWrap&quot;),
+
+        toast: document.getElementById(&quot;toast&quot;)
+
+      };
+
+
+
+      function safeReadStorage(key, fallback) {
+
+        try {
+
+          const raw = localStorage.getItem(key);
+
+          return raw ? JSON.parse(raw) : fallback;
+
+        } catch (err) {
+
+          return fallback;
+
+        }
+
+      }
+
+
+
+      function safeWriteStorage(key, value) {
+
+        try {
+
+          localStorage.setItem(key, JSON.stringify(value));
+
+        } catch (err) {
+
+          // ignore
+
+        }
+
+      }
+
+
+
+      function showToast(msg) {
+
+        els.toast.textContent = msg;
+
+        els.toast.classList.remove(&quot;toast-hidden&quot;);
+
+        clearTimeout(showToast._tid);
+
+        showToast._tid = setTimeout(() =&gt; {
+
+          els.toast.classList.add(&quot;toast-hidden&quot;);
+
+        }, 2200);
+
+      }
+
+
+
+      function toBnDigits(str) {
+
+        const map = { &quot;0&quot;: &quot;০&quot;, &quot;1&quot;: &quot;১&quot;, &quot;2&quot;: &quot;২&quot;, &quot;3&quot;: &quot;৩&quot;, &quot;4&quot;: &quot;৪&quot;, &quot;5&quot;: &quot;৫&quot;, &quot;6&quot;: &quot;৬&quot;, &quot;7&quot;: &quot;৭&quot;, &quot;8&quot;: &quot;৮&quot;, &quot;9&quot;: &quot;৯&quot; };
+
+        return String(str).replace(/[0-9]/g, (d) =&gt; map[d] || d);
+
+      }
+
+
+
+      function formatTime(sec) {
+
+        const safe = Math.max(0, Math.floor(sec));
+
+        return `${String(Math.floor(safe / 60)).padStart(2, &quot;0&quot;)}:${String(safe % 60).padStart(2, &quot;0&quot;)}`;
+
+      }
+
+
+
+      function playTone(isCorrect) {
+
+        if (!state.soundOn) return;
+
+        try {
+
+          if (!state.audioCtx) {
+
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+
+            if (!Ctx) return;
+
+            state.audioCtx = new Ctx();
+
+          }
+
+          if (state.audioCtx.state === &quot;suspended&quot;) state.audioCtx.resume();
+
+          const osc = state.audioCtx.createOscillator();
+
+          const gain = state.audioCtx.createGain();
+
+          osc.type = isCorrect ? &quot;triangle&quot; : &quot;sawtooth&quot;;
+
+          osc.frequency.value = isCorrect ? 520 : 185;
+
+          gain.gain.setValueAtTime(isCorrect ? 0.045 : 0.06, state.audioCtx.currentTime);
+
+          gain.gain.exponentialRampToValueAtTime(0.0001, state.audioCtx.currentTime + (isCorrect ? 0.045 : 0.11));
+
+          osc.connect(gain);
+
+          gain.connect(state.audioCtx.destination);
+
+          osc.start();
+
+          osc.stop(state.audioCtx.currentTime + (isCorrect ? 0.05 : 0.12));
+
+        } catch (err) {
+
+          // ignore
+
+        }
+
+      }
+
+
+
+      function getCurrentLevel() { return LEVELS[state.levelIndex]; }
+
+      function getCurrentLesson() { return getCurrentLevel().lessons[state.lessonIndex] || getCurrentLevel().lessons[0]; }
+
+      function getCurrentLineObj() { return getCurrentLesson().lines[state.lineIndex] || { bn: &quot;&quot;, keys: &quot;&quot; }; }
+
+
+
+      function getBestWpm() {
+
+        if (!state.history.length) return 0;
+
+        return state.history.reduce((max, item) =&gt; (item.wpm &gt; max ? item.wpm : max), 0);
+
+      }
+
+
+
+      function getSkillLevel(wpm) {
+
+        if (wpm &gt;= 40) return &quot;প্রো টাইপিস্ট&quot;;
+
+        if (wpm &gt;= 25) return &quot;অ্যাডভান্সড&quot;;
+
+        if (wpm &gt;= 16) return &quot;ইন্টারমিডিয়েট&quot;;
+
+        return &quot;বেসিক&quot;;
+
+      }
+
+
+
+      function loadPrefsAndHistory() {
+
+        const prefs = safeReadStorage(STORAGE_KEY_PREFS, null);
+
+        if (prefs) {
+
+          state.soundOn = prefs.soundOn !== false;
+
+          state.showKeyLabels = prefs.showKeyLabels !== false;
+
+          state.keyboardOn = prefs.keyboardOn !== false;
+
+          state.darkMode = Boolean(prefs.darkMode);
+
+        }
+
+        const hist = safeReadStorage(STORAGE_KEY_HISTORY, []);
+
+        state.history = Array.isArray(hist) ? hist : [];
+
+        const prog = safeReadStorage(STORAGE_KEY_PROGRESS, {});
+
+        state.completedLessons = (prog &amp;&amp; typeof prog === &quot;object&quot; &amp;&amp; !Array.isArray(prog)) ? prog : {};
+
+        applyPrefsUI();
+
+        els.statBestWpm.textContent = String(getBestWpm());
+
+        renderCourseProgress();
+
+        renderHistory();
+
+      }
+
+
+
+      function savePrefs() {
+
+        safeWriteStorage(STORAGE_KEY_PREFS, {
+
+          soundOn: state.soundOn,
+
+          showKeyLabels: state.showKeyLabels,
+
+          keyboardOn: state.keyboardOn,
+
+          darkMode: state.darkMode
+
+        });
+
+      }
+
+
+
+      function applyPrefsUI() {
+
+        document.body.classList.toggle(&quot;dark&quot;, state.darkMode);
+
+        els.toggleSoundBtn.textContent = state.soundOn ? &quot;🔊 শব্দ: চালু&quot; : &quot;🔇 শব্দ: বন্ধ&quot;;
+
+        els.toggleKeyLabelBtn.textContent = state.showKeyLabels ? &quot;🔤 ইংরেজি কী: চালু&quot; : &quot;🔤 ইংরেজি কী: বন্ধ&quot;;
+
+        els.toggleKbdBtn.textContent = state.keyboardOn ? &quot;⌨️ কিবোর্ড: চালু&quot; : &quot;⌨️ কিবোর্ড: বন্ধ&quot;;
+
+        els.toggleThemeBtn.textContent = state.darkMode ? &quot;☀️ লাইট&quot; : &quot;🌙 ডার্ক&quot;;
+
+        els.keyboardSection.classList.toggle(&quot;hidden&quot;, !state.keyboardOn);
+
+      }
+
+
+
+      function getCourseLessonsFlat() {
+
+        const list = [];
+
+        LEVELS.forEach((lvl, levelIdx) =&gt; {
+
+          lvl.lessons.forEach((lesson, lessonIdx) =&gt; {
+
+            list.push({ id: lesson.id, levelIdx, lessonIdx, title: lesson.title });
+
+          });
+
+        });
+
+        return list;
+
+      }
+
+
+
+      function renderCourseProgress() {
+
+        const all = getCourseLessonsFlat();
+
+        const total = all.length;
+
+        const done = all.filter((l) =&gt; Boolean(state.completedLessons[l.id])).length;
+
+        const pct = total &gt; 0 ? Math.round((done / total) * 100) : 0;
+
+
+
+        let rank = &quot;নতুন শিক্ষার্থী&quot;;
+
+        if (pct &gt;= 100) rank = &quot;প্রো গ্র্যাজুয়েট 🏆&quot;;
+
+        else if (pct &gt;= 75) rank = &quot;অ্যাডভান্সড&quot;;
+
+        else if (pct &gt;= 45) rank = &quot;ইন্টারমিডিয়েট&quot;;
+
+        else if (pct &gt;= 15) rank = &quot;শিক্ষানবিশ&quot;;
+
+
+
+        els.studentRankBadge.textContent = rank;
+
+        els.courseProgressBar.style.width = `${pct}%`;
+
+        els.courseProgressText.textContent = `${toBnDigits(done)}/${toBnDigits(total)}টি পাঠ সম্পন্ন (${toBnDigits(pct)}%) — কোনো বিজয় সফটওয়্যার ছাড়াই সরাসরি ইংরেজি কিবোর্ডে প্র্যাকটিস করুন।`;
+
+      }
+
+
+
+      function renderLevelAndLessonTabs() {
+
+        els.levelTabs.innerHTML = &quot;&quot;;
+
+        LEVELS.forEach((lvl, idx) =&gt; {
+
+          const btn = document.createElement(&quot;button&quot;);
+
+          btn.type = &quot;button&quot;;
+
+          btn.className = `level-btn${idx === state.levelIndex ? &quot; active&quot; : &quot;&quot;}`;
+
+          btn.textContent = lvl.label;
+
+          btn.addEventListener(&quot;click&quot;, () =&gt; {
+
+            state.levelIndex = idx;
+
+            state.lessonIndex = 0;
+
+            state.lineIndex = 0;
+
+            renderLevelAndLessonTabs();
+
+            renderKeyboard();
+
+            resetRound();
+
+            focusTyping();
+
+          });
+
+          els.levelTabs.appendChild(btn);
+
+        });
+
+
+
+        const curLevel = getCurrentLevel();
+
+        els.lessonTabs.innerHTML = &quot;&quot;;
+
+        curLevel.lessons.forEach((lesson, idx) =&gt; {
+
+          const btn = document.createElement(&quot;button&quot;);
+
+          btn.type = &quot;button&quot;;
+
+          btn.className = `tab-btn${idx === state.lessonIndex ? &quot; active&quot; : &quot;&quot;}`;
+
+          btn.textContent = state.completedLessons[lesson.id] ? `✓ ${lesson.title}` : lesson.title;
+
+          btn.addEventListener(&quot;click&quot;, () =&gt; {
+
+            state.lessonIndex = idx;
+
+            state.lineIndex = 0;
+
+            renderLevelAndLessonTabs();
+
+            resetRound();
+
+            focusTyping();
+
+          });
+
+          els.lessonTabs.appendChild(btn);
+
+        });
+
+
+
+        const curLesson = getCurrentLesson();
+
+        els.levelTipText.textContent = curLevel.tip || &quot;&quot;;
+
+        els.lessonMetaBadge.textContent = curLesson.timed
+
+          ? `${curLesson.badge} • টাইমড টেস্ট`
+
+          : `${curLesson.badge} • মোট ${toBnDigits(curLesson.lines.length)}টি লাইন`;
+
+      }
+
+
+
+      function renderKeyboard() {
+
+        const activeRows = new Set(getCurrentLevel().activeRows);
+
+        els.virtualKeyboard.innerHTML = &quot;&quot;;
+
+        KEY_ROWS.forEach((row) =&gt; {
+
+          const rowEl = document.createElement(&quot;div&quot;);
+
+          rowEl.className = &quot;kbd-row&quot;;
+
+          const rowActive = row.rowId === &quot;space&quot; || activeRows.has(row.rowId);
+
+          row.keys.forEach((k) =&gt; {
+
+            const keyEl = document.createElement(&quot;div&quot;);
+
+            keyEl.dataset.key = k.code;
+
+            const isShiftKey = k.code === &quot;shift_l&quot; || k.code === &quot;shift_r&quot;;
+
+            keyEl.className = [
+
+              &quot;kbd-key&quot;,
+
+              k.finger,
+
+              k.extraClass || &quot;&quot;,
+
+              k.bump ? &quot;home-row-marker&quot; : &quot;&quot;,
+
+              rowActive &amp;&amp; !isShiftKey ? &quot;&quot; : &quot;key-dim&quot;
+
+            ].filter(Boolean).join(&quot; &quot;);
+
+
+
+            if (k.label) {
+
+              keyEl.textContent = k.label;
+
+            } else {
+
+              keyEl.innerHTML = `
+
+                &lt;div class=&quot;kbd-top-line&quot;&gt;
+
+                  &lt;span class=&quot;kbd-en&quot;&gt;${k.en}&lt;/span&gt;
+
+                  &lt;span class=&quot;kbd-bn-shift&quot;&gt;${k.bnShift || &quot;&quot;}&lt;/span&gt;
+
+                &lt;/div&gt;
+
+                &lt;div class=&quot;kbd-bn-main&quot;&gt;${k.bn}&lt;/div&gt;
+
+              `;
+
+            }
+
+            rowEl.appendChild(keyEl);
+
+          });
+
+          els.virtualKeyboard.appendChild(rowEl);
+
+        });
+
+      }
+
+
+
+      function highlightTargetKey() {
+
+        const keys = els.virtualKeyboard.querySelectorAll(&quot;.kbd-key&quot;);
+
+        keys.forEach((el) =&gt; el.classList.remove(&quot;key-target&quot;, &quot;key-shift-target&quot;));
+
+
+
+        if (state.finished) {
+
+          els.fingerHint.textContent = &quot;✅ পাঠ সম্পন্ন! পরের পাঠে যান বা আবার অনুশীলন করুন&quot;;
+
+          return;
+
+        }
+
+
+
+        const line = getCurrentLineObj().keys;
+
+        const ch = line[state.charIndex];
+
+        if (ch === undefined) return;
+
+
+
+        const isUpper = /[A-Z]/.test(ch);
+
+        const baseKey = ch.toLowerCase();
+
+        const bnGlyph = BIJOY_CHAR[ch] || ch;
+
+
+
+        const targetEl = els.virtualKeyboard.querySelector(`.kbd-key[data-key=&quot;${CSS.escape(baseKey)}&quot;]`);
+
+        if (targetEl) targetEl.classList.add(&quot;key-target&quot;);
+
+
+
+        let shiftNote = &quot;&quot;;
+
+        if (isUpper) {
+
+          const isLeftKey = LEFT_HAND_KEYS.has(baseKey);
+
+          const shiftCode = isLeftKey ? &quot;shift_r&quot; : &quot;shift_l&quot;;
+
+          const shiftEl = els.virtualKeyboard.querySelector(`.kbd-key[data-key=&quot;${shiftCode}&quot;]`);
+
+          if (shiftEl) shiftEl.classList.add(&quot;key-shift-target&quot;);
+
+          shiftNote = isLeftKey ? &quot;ডান Shift + &quot; : &quot;বাম Shift + &quot;;
+
+        }
+
+
+
+        const finger = FINGER_HINTS[baseKey];
+
+        if (ch === &quot; &quot;) {
+
+          els.fingerHint.textContent = &quot;🎯 পরের বাটন: বৃদ্ধাঙ্গুল → Space&quot;;
+
+        } else {
+
+          const keyLabel = state.showKeyLabels ? `${ch.toUpperCase()} (${bnGlyph})` : bnGlyph;
+
+          els.fingerHint.textContent = `🎯 পরের বাটন: ${shiftNote}${finger || &quot;&quot;} → ${keyLabel}`;
+
+        }
+
+      }
+
+
+
+      function flashKey(ch, isOk) {
+
+        const baseKey = (ch || &quot;&quot;).toLowerCase();
+
+        const keyEl = els.virtualKeyboard.querySelector(`.kbd-key[data-key=&quot;${CSS.escape(baseKey)}&quot;]`);
+
+        if (!keyEl) return;
+
+        const cls = isOk ? &quot;key-hit-ok&quot; : &quot;key-hit-bad&quot;;
+
+        keyEl.classList.add(cls);
+
+        setTimeout(() =&gt; keyEl.classList.remove(cls), 140);
+
+      }
+
+
+
+      function renderPrompt() {
+
+        const lesson = getCurrentLesson();
+
+        const lineObj = getCurrentLineObj();
+
+        const keys = lineObj.keys;
+
+
+
+        els.currentLessonTitle.textContent = `${getCurrentLevel().label} — ${lesson.title}`;
+
+        els.subLineCounter.textContent = lesson.timed
+
+          ? `${toBnDigits(lesson.durationSec)} সেকেন্ডের টেস্ট`
+
+          : `লাইন ${toBnDigits(state.lineIndex + 1)}/${toBnDigits(lesson.lines.length)}`;
+
+
+
+        els.prevLineBtn.disabled = state.lineIndex &lt;= 0;
+
+        els.nextLineBtn.disabled = state.lineIndex &gt;= lesson.lines.length - 1;
+
+        els.prevLineBtn.style.opacity = els.prevLineBtn.disabled ? &quot;0.4&quot; : &quot;1&quot;;
+
+        els.nextLineBtn.style.opacity = els.nextLineBtn.disabled ? &quot;0.4&quot; : &quot;1&quot;;
+
+
+
+        els.banglaPreviewText.textContent = lineObj.bn;
+
+
+
+        const frag = document.createDocumentFragment();
+
+        for (let i = 0; i &lt; keys.length; i++) {
+
+          const k = keys[i];
+
+          const chip = document.createElement(&quot;span&quot;);
+
+          chip.className = &quot;token-chip&quot;;
+
+          if (k === &quot; &quot;) chip.classList.add(&quot;space-chip&quot;);
+
+
+
+          if (i &lt; state.charIndex) {
+
+            chip.classList.add(state.typedStatus[i] === &quot;wrong&quot; ? &quot;char-wrong&quot; : &quot;char-correct&quot;);
+
+          } else if (i === state.charIndex &amp;&amp; !state.finished) {
+
+            chip.classList.add(&quot;char-current&quot;);
+
+          }
+
+
+
+          const bnSpan = document.createElement(&quot;span&quot;);
+
+          bnSpan.className = &quot;token-bn&quot;;
+
+          bnSpan.textContent = BIJOY_CHAR[k] || k;
+
+          chip.appendChild(bnSpan);
+
+
+
+          if (state.showKeyLabels) {
+
+            const keySpan = document.createElement(&quot;span&quot;);
+
+            keySpan.className = &quot;token-key&quot;;
+
+            if (k === &quot; &quot;) keySpan.textContent = &quot;␣&quot;;
+
+            else if (/[A-Z]/.test(k)) keySpan.textContent = `⇧${k}`;
+
+            else keySpan.textContent = k;
+
+            chip.appendChild(keySpan);
+
+          }
+
+
+
+          frag.appendChild(chip);
+
+        }
+
+
+
+        els.promptDisplay.innerHTML = &quot;&quot;;
+
+        els.promptDisplay.appendChild(frag);
+
+
+
+        const pct = keys.length &gt; 0 ? Math.min(100, Math.round((state.charIndex / keys.length) * 100)) : 0;
+
+        els.progressBar.style.width = `${pct}%`;
+
+
+
+        highlightTargetKey();
+
+      }
+
+
+
+      function updateStatsUI() {
+
+        const lesson = getCurrentLesson();
+
+        const elapsed = state.started ? Math.max(0.5, (Date.now() - state.startTimeMs) / 1000) : 0;
+
+        const wpm = state.started &amp;&amp; elapsed &gt; 0
+
+          ? Math.round((state.correctKeystrokes / 5) / (elapsed / 60))
+
+          : 0;
+
+        const acc = state.totalKeystrokes &gt; 0
+
+          ? Math.round((state.correctKeystrokes / state.totalKeystrokes) * 100)
+
+          : 100;
+
+
+
+        els.statWpm.textContent = Number.isFinite(wpm) ? String(wpm) : &quot;0&quot;;
+
+        els.statAcc.textContent = `${Number.isFinite(acc) ? acc : 100}%`;
+
+        els.statErr.textContent = String(state.errorCount);
+
+
+
+        if (lesson.timed) {
+
+          els.statTimerLabel.textContent = &quot;বাকি সময়&quot;;
+
+          els.statTime.textContent = formatTime(Math.max(0, lesson.durationSec - Math.floor(state.elapsedSec)));
+
+        } else {
+
+          els.statTimerLabel.textContent = &quot;সময়&quot;;
+
+          els.statTime.textContent = formatTime(state.elapsedSec);
+
+        }
+
+      }
+
+
+
+      function stopTimer() {
+
+        if (state.timerId !== null) {
+
+          clearInterval(state.timerId);
+
+          state.timerId = null;
+
+        }
+
+      }
+
+
+
+      function startTimer() {
+
+        stopTimer();
+
+        state.startTimeMs = Date.now();
+
+        state.timerId = setInterval(() =&gt; {
+
+          state.elapsedSec = (Date.now() - state.startTimeMs) / 1000;
+
+          const lesson = getCurrentLesson();
+
+          if (lesson.timed &amp;&amp; state.elapsedSec &gt;= lesson.durationSec) {
+
+            state.elapsedSec = lesson.durationSec;
+
+            finishRound();
+
+          }
+
+          updateStatsUI();
+
+        }, 200);
+
+      }
+
+
+
+      function resetRound() {
+
+        stopTimer();
+
+        state.charIndex = 0;
+
+        state.typedStatus = [];
+
+        state.started = false;
+
+        state.finished = false;
+
+        state.elapsedSec = 0;
+
+        state.totalKeystrokes = 0;
+
+        state.correctKeystrokes = 0;
+
+        state.errorCount = 0;
+
+        els.resultBanner.classList.add(&quot;hidden&quot;);
+
+        els.hiddenTypingInput.value = &quot;&quot;;
+
+        renderPrompt();
+
+        updateStatsUI();
+
+      }
+
+
+
+      function finishRound() {
+
+        if (state.finished) return;
+
+        state.finished = true;
+
+        stopTimer();
+
+
+
+        const elapsed = Math.max(1, state.elapsedSec || (Date.now() - state.startTimeMs) / 1000);
+
+        const wpm = Math.round((state.correctKeystrokes / 5) / (elapsed / 60));
+
+        const acc = state.totalKeystrokes &gt; 0
+
+          ? Math.round((state.correctKeystrokes / state.totalKeystrokes) * 100)
+
+          : 100;
+
+        const lesson = getCurrentLesson();
+
+        const level = getCurrentLevel();
+
+
+
+        els.skillBadge.textContent = getSkillLevel(wpm);
+
+        els.resultSummaryText.textContent = `গতি: ${wpm} WPM • নির্ভুলতা: ${acc}% • ভুল: ${state.errorCount}টি • সময়: ${formatTime(elapsed)}`;
+
+        state.lastResult = {
+
+          lessonTitle: `${level.label} — ${lesson.title}`,
+
+          wpm,
+
+          acc,
+
+          errors: state.errorCount,
+
+          timeStr: formatTime(elapsed),
+
+          skill: getSkillLevel(wpm),
+
+          passed: wpm &gt;= 20 &amp;&amp; acc &gt;= 90
+
+        };
+
+        els.resultBanner.classList.remove(&quot;hidden&quot;);
+
+
+
+        const activeStName = (els.topStudentNameInput.value || els.studentNameInput.value || &quot;&quot;).trim();
+
+        state.history.unshift({
+
+          student: activeStName || &quot;-&quot;,
+
+          lesson: `${level.label.split(&quot;:&quot;)[0]} • ${lesson.title}`,
+
+          lineLabel: lesson.timed ? `${toBnDigits(lesson.durationSec)} সে.` : `লাইন ${toBnDigits(state.lineIndex + 1)}`,
+
+          wpm,
+
+          acc,
+
+          errors: state.errorCount,
+
+          timeStr: new Date().toLocaleTimeString(&quot;bn-BD&quot;, { hour: &quot;2-digit&quot;, minute: &quot;2-digit&quot; })
+
+        });
+
+        state.history = state.history.slice(0, 15);
+
+        safeWriteStorage(STORAGE_KEY_HISTORY, state.history);
+
+
+
+        state.completedLessons[lesson.id] = true;
+
+        safeWriteStorage(STORAGE_KEY_PROGRESS, state.completedLessons);
+
+        renderCourseProgress();
+
+        renderLevelAndLessonTabs();
+
+        els.statBestWpm.textContent = String(getBestWpm());
+
+        renderHistory();
+
+        renderPrompt();
+
+        updateStatsUI();
+
+        showToast(`সম্পন্ন! ${wpm} WPM (${acc}% নির্ভুল)`);
+
+      }
+
+
+
+      function renderHistory() {
+
+        if (!state.history.length) {
+
+          els.historyContainer.innerHTML = `&lt;p class=&quot;history-empty&quot;&gt;এখনো কোনো পাঠ সম্পন্ন হয়নি। একটি পাঠ শেষ করলেই আপনার WPM ও নির্ভুলতা এখানে সংরক্ষিত হবে।&lt;/p&gt;`;
+
+          return;
+
+        }
+
+        const rows = state.history.map((item) =&gt; `
+
+          &lt;tr&gt;
+
+            &lt;td class=&quot;font-semibold&quot;&gt;${item.student &amp;&amp; item.student !== &quot;-&quot; ? `${item.student} — ` : &quot;&quot;}${item.lesson} &lt;span class=&quot;text-11 font-normal text-muted&quot;&gt;(${item.lineLabel})&lt;/span&gt;&lt;/td&gt;
+
+            &lt;td class=&quot;text-center font-bold text-accent&quot;&gt;${item.wpm}&lt;/td&gt;
+
+            &lt;td class=&quot;text-center font-semibold text-emerald&quot;&gt;${item.acc}%&lt;/td&gt;
+
+            &lt;td class=&quot;text-center font-semibold text-rose&quot;&gt;${item.errors}&lt;/td&gt;
+
+            &lt;td class=&quot;text-11 text-muted&quot;&gt;${item.timeStr}&lt;/td&gt;
+
+          &lt;/tr&gt;
+
+        `).join(&quot;&quot;);
+
+
+
+        els.historyContainer.innerHTML = `
+
+          &lt;table class=&quot;history-table&quot;&gt;
+
+            &lt;thead&gt;
+
+              &lt;tr&gt;
+
+                &lt;th&gt;পাঠ&lt;/th&gt;
+
+                &lt;th class=&quot;text-center&quot;&gt;WPM&lt;/th&gt;
+
+                &lt;th class=&quot;text-center&quot;&gt;নির্ভুলতা&lt;/th&gt;
+
+                &lt;th class=&quot;text-center&quot;&gt;ভুল&lt;/th&gt;
+
+                &lt;th&gt;সময়&lt;/th&gt;
+
+              &lt;/tr&gt;
+
+            &lt;/thead&gt;
+
+            &lt;tbody&gt;${rows}&lt;/tbody&gt;
+
+          &lt;/table&gt;
+
+        `;
+
+      }
+
+
+
+      function handleCharacterInput(ch) {
+
+        if (state.finished) return;
+
+        const keys = getCurrentLineObj().keys;
+
+        if (!keys.length) return;
+
+
+
+        if (!state.started) {
+
+          state.started = true;
+
+          startTimer();
+
+        }
+
+
+
+        const expected = keys[state.charIndex];
+
+        state.totalKeystrokes++;
+
+
+
+        if (ch === expected) {
+
+          state.typedStatus[state.charIndex] = &quot;correct&quot;;
+
+          state.correctKeystrokes++;
+
+          state.charIndex++;
+
+          playTone(true);
+
+          flashKey(ch, true);
+
+        } else {
+
+          state.typedStatus[state.charIndex] = &quot;wrong&quot;;
+
+          state.errorCount++;
+
+          state.charIndex++;
+
+          playTone(false);
+
+          flashKey(ch, false);
+
+        }
+
+
+
+        renderPrompt();
+
+        updateStatsUI();
+
+
+
+        if (state.charIndex &gt;= keys.length) {
+
+          finishRound();
+
+        }
+
+      }
+
+
+
+      function handleBackspace() {
+
+        if (state.finished || state.charIndex &lt;= 0) return;
+
+        state.charIndex--;
+
+        state.typedStatus.pop();
+
+        renderPrompt();
+
+      }
+
+
+
+      function focusTyping() {
+
+        els.hiddenTypingInput.focus({ preventScroll: true });
+
+        els.focusStatus.textContent = &quot;🟢 টাইপিংয়ের জন্য প্রস্তুত • English কিবোর্ড চালু রাখুন&quot;;
+
+      }
+
+
+
+      // Events
+
+      els.typingCard.addEventListener(&quot;click&quot;, focusTyping);
+
+
+
+      els.hiddenTypingInput.addEventListener(&quot;blur&quot;, () =&gt; {
+
+        els.focusStatus.textContent = &quot;বক্সে ক্লিক করে টাইপ শুরু করুন • Space = ␣&quot;;
+
+      });
+
+
+
+      document.addEventListener(&quot;keydown&quot;, (e) =&gt; {
+
+        if (document.activeElement === els.studentNameInput || document.activeElement === els.studentBatchInput || document.activeElement === els.topStudentNameInput || document.activeElement === els.topStudentBatchInput || (document.getElementById(&quot;htmlCopyModal&quot;) &amp;&amp; document.getElementById(&quot;htmlCopyModal&quot;).classList.contains(&quot;open&quot;))) return;
+
+        if (e.key === &quot;Escape&quot;) {
+
+          e.preventDefault();
+
+          resetRound();
+
+          focusTyping();
+
+          return;
+
+        }
+
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+
+
+        if (e.key === &quot;Backspace&quot;) {
+
+          e.preventDefault();
+
+          handleBackspace();
+
+          return;
+
+        }
+
+
+
+        if (e.key.length === 1) {
+
+          e.preventDefault();
+
+          handleCharacterInput(e.key);
+
+        }
+
+      });
+
+
+
+      els.hiddenTypingInput.addEventListener(&quot;input&quot;, () =&gt; {
+
+        const val = els.hiddenTypingInput.value;
+
+        if (!val) return;
+
+        for (const ch of val) handleCharacterInput(ch);
+
+        els.hiddenTypingInput.value = &quot;&quot;;
+
+      });
+
+
+
+      els.prevLineBtn.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+        e.stopPropagation();
+
+        if (state.lineIndex &gt; 0) {
+
+          state.lineIndex--;
+
+          resetRound();
+
+          focusTyping();
+
+        }
+
+      });
+
+
+
+      els.nextLineBtn.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+        e.stopPropagation();
+
+        const lesson = getCurrentLesson();
+
+        if (state.lineIndex &lt; lesson.lines.length - 1) {
+
+          state.lineIndex++;
+
+          resetRound();
+
+          focusTyping();
+
+        }
+
+      });
+
+
+
+      els.restartBtn.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+        e.stopPropagation();
+
+        resetRound();
+
+        focusTyping();
+
+      });
+
+
+
+      els.printResultBtn.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+        e.stopPropagation();
+
+        const r = state.lastResult || {
+
+          lessonTitle: `${getCurrentLevel().label} — ${getCurrentLesson().title}`,
+
+          wpm: 0,
+
+          acc: 100,
+
+          errors: 0,
+
+          timeStr: &quot;00:00&quot;,
+
+          skill: &quot;বেসিক&quot;,
+
+          passed: false
+
+        };
+
+        const name = (els.studentNameInput.value || &quot;&quot;).trim() || &quot;নাম উল্লেখ করা হয়নি&quot;;
+
+        const batch = (els.studentBatchInput.value || &quot;&quot;).trim() || &quot;-&quot;;
+
+        els.printStudentName.textContent = name;
+
+        els.printStudentBatch.textContent = batch;
+
+        els.printLessonName.textContent = r.lessonTitle;
+
+        els.printExamDate.textContent = new Date().toLocaleDateString(&quot;bn-BD&quot;);
+
+        els.printWpm.textContent = String(r.wpm);
+
+        els.printAcc.textContent = `${r.acc}%`;
+
+        els.printErr.textContent = String(r.errors);
+
+        els.printTime.textContent = r.timeStr;
+
+        els.printSkill.textContent = r.skill;
+
+        els.printPassBadge.textContent = r.passed ? &quot;উত্তীর্ণ (PASSED) — সরকারি চাকরি মানদণ্ড&quot; : &quot;আরও অনুশীলন প্রয়োজন&quot;;
+
+        els.printPassBadge.classList.toggle(&quot;fail&quot;, !r.passed);
+
+        const metaTbl = document.querySelector(&quot;#printableResultCard .p-meta-table&quot;);
+
+        const scoreTbl = document.querySelector(&quot;#printableResultCard .p-score-table&quot;);
+
+        if (metaTbl) metaTbl.style.display = &quot;table&quot;;
+
+        if (scoreTbl) scoreTbl.style.display = &quot;table&quot;;
+
+        els.printReportTableWrap.style.display = &quot;none&quot;;
+
+        window.print();
+
+      });
+
+
+
+      els.retryLessonBtn.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+        e.stopPropagation();
+
+        resetRound();
+
+        focusTyping();
+
+      });
+
+
+
+      els.nextLessonBtn.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+        e.stopPropagation();
+
+        const level = getCurrentLevel();
+
+        const lesson = getCurrentLesson();
+
+        if (!lesson.timed &amp;&amp; state.lineIndex &lt; lesson.lines.length - 1) {
+
+          state.lineIndex++;
+
+        } else if (state.lessonIndex &lt; level.lessons.length - 1) {
+
+          state.lessonIndex++;
+
+          state.lineIndex = 0;
+
+        } else if (state.levelIndex &lt; LEVELS.length - 1) {
+
+          state.levelIndex++;
+
+          state.lessonIndex = 0;
+
+          state.lineIndex = 0;
+
+          renderKeyboard();
+
+        } else {
+
+          state.levelIndex = 0;
+
+          state.lessonIndex = 0;
+
+          state.lineIndex = 0;
+
+          renderKeyboard();
+
+        }
+
+        renderLevelAndLessonTabs();
+
+        resetRound();
+
+        focusTyping();
+
+      });
+
+
+
+      els.toggleSoundBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        state.soundOn = !state.soundOn;
+
+        savePrefs();
+
+        applyPrefsUI();
+
+      });
+
+
+
+      els.toggleKeyLabelBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        state.showKeyLabels = !state.showKeyLabels;
+
+        savePrefs();
+
+        applyPrefsUI();
+
+        renderPrompt();
+
+      });
+
+
+
+      els.toggleKbdBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        state.keyboardOn = !state.keyboardOn;
+
+        savePrefs();
+
+        applyPrefsUI();
+
+      });
+
+
+
+      function getCleanHtmlSource() {
+
+        const clone = document.documentElement.cloneNode(true);
+
+        const clonedModal = clone.querySelector(&quot;#htmlCopyModal&quot;);
+
+        if (clonedModal) clonedModal.classList.remove(&quot;open&quot;);
+
+        const clonedTa = clone.querySelector(&quot;#htmlSourceTextarea&quot;);
+
+        if (clonedTa) clonedTa.textContent = &quot;&quot;;
+
+        const clonedStatus = clone.querySelector(&quot;#htmlCopyStatus&quot;);
+
+        if (clonedStatus) clonedStatus.textContent = &quot;&quot;;
+
+        const clonedToast = clone.querySelector(&quot;#toast&quot;);
+
+        if (clonedToast) clonedToast.classList.remove(&quot;show&quot;, &quot;opacity-100&quot;);
+
+        return &quot;&lt;!DOCTYPE html&gt;\n&quot; + clone.outerHTML;
+
+      }
+
+
+
+      function setupHtmlCopyModal() {
+
+        const modal = document.getElementById(&quot;htmlCopyModal&quot;);
+
+        const closeBtn = document.getElementById(&quot;htmlCopyCloseBtn&quot;);
+
+        const ta = document.getElementById(&quot;htmlSourceTextarea&quot;);
+
+        const doBtn = document.getElementById(&quot;htmlCopyDoBtn&quot;);
+
+        const selectBtn = document.getElementById(&quot;htmlCopySelectBtn&quot;);
+
+        const downloadBtn = document.getElementById(&quot;htmlCopyDownloadBtn&quot;);
+
+        const statusEl = document.getElementById(&quot;htmlCopyStatus&quot;);
+
+        const sizeEl = document.getElementById(&quot;htmlCopySize&quot;);
+
+        if (!modal || !ta) return;
+
+
+
+        function closeModal() {
+
+          modal.classList.remove(&quot;open&quot;);
+
+        }
+
+
+
+        function selectAllCode() {
+
+          ta.focus();
+
+          ta.select();
+
+          try { ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+
+        }
+
+
+
+        function copyCode() {
+
+          selectAllCode();
+
+          const showOk = () =&gt; {
+
+            statusEl.textContent = &quot;✅ কপি সফল! নোটপ্যাড বা গিটহাবে পেস্ট করুন।&quot;;
+
+            statusEl.style.color = &quot;#059669&quot;;
+
+            showToast(&quot;সম্পূর্ণ HTML কোড কপি হয়েছে!&quot;);
+
+          };
+
+          const showManual = () =&gt; {
+
+            statusEl.textContent = &quot;⚠️ ব্রাউজার কপি ব্লক করেছে — Ctrl+C চেপে কপি করুন বা .html ডাউনলোড করুন।&quot;;
+
+            statusEl.style.color = &quot;#d97706&quot;;
+
+          };
+
+          if (navigator.clipboard &amp;&amp; window.isSecureContext) {
+
+            navigator.clipboard.writeText(ta.value).then(showOk).catch(() =&gt; {
+
+              let ok = false;
+
+              try { ok = document.execCommand(&quot;copy&quot;); } catch (e) { ok = false; }
+
+              if (ok) showOk(); else showManual();
+
+            });
+
+          } else {
+
+            let ok = false;
+
+            try { ok = document.execCommand(&quot;copy&quot;); } catch (e) { ok = false; }
+
+            if (ok) showOk(); else showManual();
+
+          }
+
+        }
+
+
+
+        els.copyHtmlBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+          const src = getCleanHtmlSource();
+
+          ta.value = src;
+
+          const kb = (src.length / 1024).toFixed(1);
+
+          if (sizeEl) sizeEl.textContent = kb + &quot; KB&quot;;
+
+          statusEl.textContent = &quot;&quot;;
+
+          modal.classList.add(&quot;open&quot;);
+
+          setTimeout(selectAllCode, 30);
+
+        });
+
+
+
+        doBtn.addEventListener(&quot;click&quot;, copyCode);
+
+        selectBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+          selectAllCode();
+
+          statusEl.textContent = &quot;সব সিলেক্ট হয়েছে — এখন Ctrl+C চাপুন।&quot;;
+
+          statusEl.style.color = &quot;#2563eb&quot;;
+
+        });
+
+        downloadBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+          const blob = new Blob([ta.value || getCleanHtmlSource()], { type: &quot;text/html;charset=utf-8&quot; });
+
+          const url = URL.createObjectURL(blob);
+
+          const a = document.createElement(&quot;a&quot;);
+
+          a.href = url;
+
+          a.download = &quot;bangla_bijoy_typing_offline.html&quot;;
+
+          document.body.appendChild(a);
+
+          a.click();
+
+          document.body.removeChild(a);
+
+          setTimeout(() =&gt; URL.revokeObjectURL(url), 1000);
+
+          statusEl.textContent = &quot;⬇ ফাইল ডাউনলোড শুরু হয়েছে!&quot;;
+
+          statusEl.style.color = &quot;#059669&quot;;
+
+        });
+
+        closeBtn.addEventListener(&quot;click&quot;, closeModal);
+
+        modal.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+          if (e.target === modal) closeModal();
+
+        });
+
+        document.addEventListener(&quot;keydown&quot;, (e) =&gt; {
+
+          if (e.key === &quot;Escape&quot; &amp;&amp; modal.classList.contains(&quot;open&quot;)) closeModal();
+
+        });
+
+      }
+
+      setupHtmlCopyModal();
+
+
+
+      els.toggleThemeBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        state.darkMode = !state.darkMode;
+
+        savePrefs();
+
+        applyPrefsUI();
+
+      });
+
+
+
+      els.continueCourseBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        const all = getCourseLessonsFlat();
+
+        const nextItem = all.find((l) =&gt; !state.completedLessons[l.id]) || all[0];
+
+        if (!nextItem) return;
+
+        state.levelIndex = nextItem.levelIdx;
+
+        state.lessonIndex = nextItem.lessonIdx;
+
+        state.lineIndex = 0;
+
+        renderLevelAndLessonTabs();
+
+        renderKeyboard();
+
+        resetRound();
+
+        focusTyping();
+
+        showToast(`শুরু হয়েছে: ${nextItem.title}`);
+
+      });
+
+
+
+      els.toggleRoadmapBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        els.roadmapPanel.classList.toggle(&quot;hidden&quot;);
+
+      });
+
+
+
+      els.resetProgressBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        if (!state.confirmResetArm) {
+
+          state.confirmResetArm = true;
+
+          els.resetProgressBtn.textContent = &quot;নিশ্চিত?&quot;;
+
+          clearTimeout(state._resetArmTid);
+
+          state._resetArmTid = setTimeout(() =&gt; {
+
+            state.confirmResetArm = false;
+
+            els.resetProgressBtn.textContent = &quot;রিসেট&quot;;
+
+          }, 3000);
+
+          return;
+
+        }
+
+        state.confirmResetArm = false;
+
+        els.resetProgressBtn.textContent = &quot;রিসেট&quot;;
+
+        state.completedLessons = {};
+
+        safeWriteStorage(STORAGE_KEY_PROGRESS, {});
+
+        renderCourseProgress();
+
+        renderLevelAndLessonTabs();
+
+        showToast(&quot;কোর্স প্রোগ্রেস রিসেট করা হয়েছে&quot;);
+
+      });
+
+
+
+      els.printHistoryBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        if (!state.history.length) {
+
+          showToast(&quot;প্রিন্ট করার মতো কোনো ফলাফল এখনো নেই&quot;);
+
+          return;
+
+        }
+
+        const metaTbl = document.querySelector(&quot;#printableResultCard .p-meta-table&quot;);
+
+        const scoreTbl = document.querySelector(&quot;#printableResultCard .p-score-table&quot;);
+
+        if (metaTbl) metaTbl.style.display = &quot;none&quot;;
+
+        if (scoreTbl) scoreTbl.style.display = &quot;none&quot;;
+
+
+
+        els.printPassBadge.textContent = `বিজয় ৫২ বাংলা টাইপিং — পূর্ণাঙ্গ প্র্যাকটিস রেজাল্ট শিট (${toBnDigits(state.history.length)}টি রেকর্ড)`;
+
+        els.printPassBadge.classList.remove(&quot;fail&quot;);
+
+
+
+        const rowsHtml = state.history.map((item, idx) =&gt; `
+
+          &lt;tr&gt;
+
+            &lt;td style=&quot;text-align:center;&quot;&gt;${toBnDigits(idx + 1)}&lt;/td&gt;
+
+            &lt;td style=&quot;text-align:left;&quot;&gt;${item.student &amp;&amp; item.student !== &quot;-&quot; ? item.student : &quot;উল্লেখ নেই&quot;}&lt;/td&gt;
+
+            &lt;td style=&quot;text-align:left;&quot;&gt;${item.lesson} (${item.lineLabel})&lt;/td&gt;
+
+            &lt;td style=&quot;text-align:center;&quot;&gt;${item.wpm}&lt;/td&gt;
+
+            &lt;td style=&quot;text-align:center;&quot;&gt;${item.acc}%&lt;/td&gt;
+
+            &lt;td style=&quot;text-align:center;&quot;&gt;${item.errors}&lt;/td&gt;
+
+            &lt;td style=&quot;text-align:center;&quot;&gt;${item.timeStr}&lt;/td&gt;
+
+          &lt;/tr&gt;
+
+        `).join(&quot;&quot;);
+
+
+
+        els.printReportTableWrap.innerHTML = `
+
+          &lt;table class=&quot;p-score-table&quot; style=&quot;font-size:0.85rem;&quot;&gt;
+
+            &lt;thead&gt;
+
+              &lt;tr&gt;
+
+                &lt;th&gt;ক্রম&lt;/th&gt;
+
+                &lt;th style=&quot;text-align:left;&quot;&gt;শিক্ষার্থীর নাম&lt;/th&gt;
+
+                &lt;th style=&quot;text-align:left;&quot;&gt;পাঠ&lt;/th&gt;
+
+                &lt;th&gt;WPM&lt;/th&gt;
+
+                &lt;th&gt;নির্ভুলতা&lt;/th&gt;
+
+                &lt;th&gt;ভুল&lt;/th&gt;
+
+                &lt;th&gt;সময়&lt;/th&gt;
+
+              &lt;/tr&gt;
+
+            &lt;/thead&gt;
+
+            &lt;tbody&gt;${rowsHtml}&lt;/tbody&gt;
+
+          &lt;/table&gt;
+
+        `;
+
+        els.printReportTableWrap.style.display = &quot;block&quot;;
+
+        window.print();
+
+      });
+
+
+
+      els.clearHistoryBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        state.history = [];
+
+        safeWriteStorage(STORAGE_KEY_HISTORY, []);
+
+        els.statBestWpm.textContent = &quot;0&quot;;
+
+        renderHistory();
+
+        showToast(&quot;হিস্ট্রি মুছে ফেলা হয়েছে&quot;);
+
+      });
+
+
+
+      const STORAGE_KEY_STUDENT = &quot;huda_bijoy_student_v1&quot;;
+
+      function loadStudentInfo() {
+
+        const info = safeReadStorage(STORAGE_KEY_STUDENT, { name: &quot;&quot;, batch: &quot;&quot; });
+
+        if (info.name) {
+
+          els.topStudentNameInput.value = info.name;
+
+          els.studentNameInput.value = info.name;
+
+        }
+
+        if (info.batch) {
+
+          els.topStudentBatchInput.value = info.batch;
+
+          els.studentBatchInput.value = info.batch;
+
+        }
+
+      }
+
+      function syncStudentInfo(fromTop) {
+
+        const name = fromTop ? els.topStudentNameInput.value : els.studentNameInput.value;
+
+        const batch = fromTop ? els.topStudentBatchInput.value : els.studentBatchInput.value;
+
+        els.topStudentNameInput.value = name;
+
+        els.studentNameInput.value = name;
+
+        els.topStudentBatchInput.value = batch;
+
+        els.studentBatchInput.value = batch;
+
+        safeWriteStorage(STORAGE_KEY_STUDENT, { name: name.trim(), batch: batch.trim() });
+
+      }
+
+      els.topStudentNameInput.addEventListener(&quot;input&quot;, () =&gt; syncStudentInfo(true));
+
+      els.topStudentBatchInput.addEventListener(&quot;input&quot;, () =&gt; syncStudentInfo(true));
+
+      els.studentNameInput.addEventListener(&quot;input&quot;, () =&gt; syncStudentInfo(false));
+
+      els.studentBatchInput.addEventListener(&quot;input&quot;, () =&gt; syncStudentInfo(false));
+
+
+
+      loadPrefsAndHistory();
+
+      loadStudentInfo();
+
+
+
+      const MAX_STUDENTS = 10;
+
+      const STORAGE_KEY_ROSTER = &quot;huda_bijoy_roster_v1&quot;;
+
+      let savedStudents = safeReadStorage(STORAGE_KEY_ROSTER, []);
+
+      if (!Array.isArray(savedStudents)) savedStudents = [];
+
+
+
+      function renderStudentRoster() {
+
+        const curName = (els.topStudentNameInput.value || &quot;&quot;).trim();
+
+        els.rosterCountText.textContent = `${toBnDigits(savedStudents.length)}/${toBnDigits(MAX_STUDENTS)}`;
+
+        els.studentRosterChips.innerHTML = &quot;&quot;;
+
+        if (!savedStudents.length) {
+
+          const empty = document.createElement(&quot;span&quot;);
+
+          empty.className = &quot;text-11 text-muted&quot;;
+
+          empty.textContent = &quot;এখনো কোনো শিক্ষার্থী সেভ করা হয়নি। নাম ও ব্যাচ লিখে &#39;+ নাম সেভ&#39; চাপুন।&quot;;
+
+          els.studentRosterChips.appendChild(empty);
+
+          return;
+
+        }
+
+        savedStudents.forEach((st, idx) =&gt; {
+
+          const chip = document.createElement(&quot;div&quot;);
+
+          chip.className = &quot;student-chip&quot; + (st.name === curName ? &quot; active&quot; : &quot;&quot;);
+
+          const label = document.createElement(&quot;span&quot;);
+
+          label.textContent = st.batch ? `${st.name} (${st.batch})` : st.name;
+
+          chip.appendChild(label);
+
+
+
+          const del = document.createElement(&quot;button&quot;);
+
+          del.type = &quot;button&quot;;
+
+          del.className = &quot;student-chip-del&quot;;
+
+          del.title = &quot;মুছে ফেলুন&quot;;
+
+          del.textContent = &quot;×&quot;;
+
+          del.addEventListener(&quot;click&quot;, (e) =&gt; {
+
+            e.stopPropagation();
+
+            savedStudents.splice(idx, 1);
+
+            safeWriteStorage(STORAGE_KEY_ROSTER, savedStudents);
+
+            renderStudentRoster();
+
+            showToast(&quot;শিক্ষার্থীর নাম তালিকা থেকে মুছে ফেলা হয়েছে&quot;);
+
+          });
+
+          chip.appendChild(del);
+
+
+
+          chip.addEventListener(&quot;click&quot;, () =&gt; {
+
+            els.topStudentNameInput.value = st.name;
+
+            els.topStudentBatchInput.value = st.batch || &quot;&quot;;
+
+            syncStudentInfo(true);
+
+            renderStudentRoster();
+
+            showToast(`সিলেক্ট করা হয়েছে: ${st.name}`);
+
+          });
+
+          els.studentRosterChips.appendChild(chip);
+
+        });
+
+      }
+
+
+
+      els.saveStudentBtn.addEventListener(&quot;click&quot;, () =&gt; {
+
+        const name = (els.topStudentNameInput.value || &quot;&quot;).trim();
+
+        const batch = (els.topStudentBatchInput.value || &quot;&quot;).trim();
+
+        if (!name) {
+
+          showToast(&quot;প্রথমে শিক্ষার্থীর নাম লিখুন&quot;);
+
+          return;
+
+        }
+
+        const existingIdx = savedStudents.findIndex((st) =&gt; st.name.toLowerCase() === name.toLowerCase());
+
+        if (existingIdx !== -1) {
+
+          savedStudents[existingIdx].batch = batch;
+
+          showToast(`আপডেট হয়েছে: ${name}`);
+
+        } else {
+
+          if (savedStudents.length &gt;= MAX_STUDENTS) {
+
+            showToast(&quot;সর্বোচ্চ ১০ জন শিক্ষার্থী সেভ করা যাবে — নতুন যোগ করতে আগের একটি মুছুন&quot;);
+
+            return;
+
+          }
+
+          savedStudents.push({ name, batch });
+
+          showToast(`সেভ হয়েছে: ${name} (${toBnDigits(savedStudents.length)}/${toBnDigits(MAX_STUDENTS)})`);
+
+        }
+
+        safeWriteStorage(STORAGE_KEY_ROSTER, savedStudents);
+
+        syncStudentInfo(true);
+
+        renderStudentRoster();
+
+      });
+
+
+
+      renderStudentRoster();
+
+      renderLevelAndLessonTabs();
+
+      renderKeyboard();
+
+      resetRound();
+
+    })();
+
+  &lt;/script&gt;
+
+
+
+  &lt;div id=&quot;htmlCopyModal&quot; class=&quot;html-copy-modal no-print&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;htmlCopyTitle&quot;&gt;
+
+    &lt;div class=&quot;html-copy-dialog&quot;&gt;
+
+      &lt;div class=&quot;html-copy-head&quot;&gt;
+
+        &lt;h3 id=&quot;htmlCopyTitle&quot;&gt;📋 সম্পূর্ণ HTML কোড কপি / ডাউনলোড&lt;/h3&gt;
+
+        &lt;button id=&quot;htmlCopyCloseBtn&quot; type=&quot;button&quot; class=&quot;html-copy-close&quot; aria-label=&quot;বন্ধ করুন&quot;&gt;✕ বন্ধ&lt;/button&gt;
+
+      &lt;/div&gt;
+
+      &lt;div class=&quot;html-copy-body&quot;&gt;
+
+        &lt;p class=&quot;html-copy-hint&quot;&gt;নিচের বক্সে সম্পূর্ণ অফলাইন HTML কোড (&lt;span id=&quot;htmlCopySize&quot;&gt;&lt;/span&gt;) আছে। &lt;strong&gt;সব কপি করুন&lt;/strong&gt; বাটনে ক্লিক করুন, অথবা বক্সে ক্লিক করে &lt;strong&gt;Ctrl+A&lt;/strong&gt; ও &lt;strong&gt;Ctrl+C&lt;/strong&gt; চেপে কপি করে Notepad-এ পেস্ট করুন বা GitHub-এ &lt;code&gt;index.html&lt;/code&gt; হিসেবে সেভ করুন।&lt;/p&gt;
+
+        &lt;textarea id=&quot;htmlSourceTextarea&quot; class=&quot;html-copy-textarea&quot; readonly spellcheck=&quot;false&quot;&gt;&lt;/textarea&gt;
+
+      &lt;/div&gt;
+
+      &lt;div class=&quot;html-copy-actions&quot;&gt;
+
+        &lt;button id=&quot;htmlCopyDoBtn&quot; type=&quot;button&quot; class=&quot;html-btn-primary&quot;&gt;📋 সব কপি করুন&lt;/button&gt;
+
+        &lt;button id=&quot;htmlCopySelectBtn&quot; type=&quot;button&quot; class=&quot;html-btn-secondary&quot;&gt;✓ সব সিলেক্ট&lt;/button&gt;
+
+        &lt;button id=&quot;htmlCopyDownloadBtn&quot; type=&quot;button&quot; class=&quot;html-btn-green&quot;&gt;⬇ .html ডাউনলোড&lt;/button&gt;
+
+        &lt;span id=&quot;htmlCopyStatus&quot; class=&quot;html-copy-status&quot;&gt;&lt;/span&gt;
+
+      &lt;/div&gt;
+
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
